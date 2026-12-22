@@ -792,7 +792,11 @@ header, main, footer {
 .interests-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 18px;
+  gap: 24px;
+}
+
+.interests-grid-three {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
 }
 
 .interest-card h3 {
@@ -1142,6 +1146,7 @@ body.motion-off #spore-canvas {
   .case-grid,
   .skills-grid,
   .interests-grid,
+  .interests-grid-three,
   .shelf-grid,
   .contact-card {
     grid-template-columns: 1fr;

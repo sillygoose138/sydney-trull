@@ -3,12 +3,12 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Sydney Trull — Cybersecurity Analyst &amp; Portfolio</title>
-  <meta name="description" content="Portfolio of Sydney Trull: cybersecurity analyst focused on SOC operations, SIEM detection tuning, technical documentation, and nature-inspired design." />
+  <title>Sydney Trull — Cybersecurity Analyst</title>
+  <meta name="description" content="Sydney Trull: cybersecurity analyst focused on security operations, detection, and response." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=8" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=9" />
 </head>
 <body>
   <div class="psylo-bg" aria-hidden="true"></div>
@@ -29,466 +29,220 @@
         <span class="brand-name">Sydney Trull</span>
       </a>
 
-      <button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="site-nav">
-        <span></span>
-        <span></span>
-      </button>
-
       <nav class="site-nav" id="site-nav" aria-label="Primary">
-        <a href="#about">About</a>
-        <a href="#investigate">Case studies</a>
-        <a href="#experience">Experience</a>
-        <a href="#skills">Skills</a>
-        <a href="#interests">Life</a>
-        <a href="#links" class="nav-cta">Links</a>
+        <a href="#resume">Resume</a>
+        <a href="#side">Personal</a>
+        <a href="resume.html" class="nav-cta">Print PDF</a>
       </nav>
     </div>
   </header>
 
-  <main>
-    <section class="hero">
-      <div class="container hero-single">
-        <div class="hero-copy reveal">
-          <div class="status-pill">
-            <span class="status-dot" aria-hidden="true"></span>
-            <span>Carlinville, IL &middot; Security operations</span>
+  <main class="container page-layout">
+    <!-- Left main column: concise resume -->
+    <div class="main-col" id="resume">
+      <section class="card resume-card reveal is-visible">
+        <div class="resume-top">
+          <div>
+            <h1 class="hero-title">Sydney Trull</h1>
+            <p class="role-subtitle">Cybersecurity analyst / security operations</p>
+            <p class="contact-inline">
+              Carlinville, IL &middot;
+              <a class="inline-link" href="mailto:strull138@gmail.com">strull138@gmail.com</a> &middot;
+              <a class="inline-link" href="https://www.linkedin.com/in/strull/" target="_blank" rel="noopener noreferrer">linkedin.com/in/strull</a>
+            </p>
           </div>
+          <a class="btn btn-primary btn-sm" href="resume.html">Print / save PDF</a>
+        </div>
 
-          <h1 class="hero-title">Sydney Trull</h1>
-          <p class="hero-tagline">Cybersecurity analyst</p>
-
-          <p class="hero-lead">
-            I have spent over four years working full time in security operations and nearly three years in threat intelligence internships. Most of my day-to-day work is investigating alerts across endpoint, identity, email, cloud, and network tools, tuning SIEM rules, and writing clear notes for handoffs and end users. I also hold CompTIA Security+.
+        <div class="resume-block">
+          <h2 class="resume-heading">Summary</h2>
+          <p class="resume-text">
+            Security+ certified cybersecurity analyst with 4+ years of full-time experience in enterprise security operations, following nearly three years in threat intelligence internships. Experienced in alert triage, incident investigations, cloud and identity security, SIEM detection development, and workflow automation. Skilled at communicating with users and documenting findings to support timely response.
           </p>
+        </div>
 
-          <div class="hero-actions">
-            <a class="btn btn-primary" href="#investigate">How I investigate</a>
-            <a class="btn btn-secondary" href="resume.html">Web resume</a>
-            <a class="btn btn-secondary" href="https://www.linkedin.com/in/strull/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <div class="resume-block">
+          <h2 class="resume-heading">Experience</h2>
+
+          <div class="job">
+            <div class="job-head">
+              <div>
+                <h3>Associate Security Analyst</h3>
+                <p class="job-company">Tyler Technologies</p>
+              </div>
+              <span class="timeline-date">Apr 2022 &ndash; Dec 2026</span>
+            </div>
+            <ul class="clean-list">
+              <li>Investigated daily AWS GuardDuty findings, managed security tickets, and contacted users to validate suspicious activity and determine next steps.</li>
+              <li>Analyzed endpoint activity, process trees, and malware detections using CrowdStrike Falcon; performed host containment and escalated incidents as appropriate.</li>
+              <li>Queried security logs using CQL in Falcon Next-Gen SIEM; developed and tuned detection rules and documented analysis and recommendations.</li>
+              <li>Investigated suspicious sign-ins, account compromise, MFA events, and lockouts using Microsoft Entra ID and Okta.</li>
+              <li>Investigated reported phishing emails using Proofpoint and Microsoft Defender for Office 365, with ANY.RUN and VirusTotal for threat analysis.</li>
+              <li>Reviewed suspicious IP addresses, DNS, VPN activity, and firewall logs using Palo Alto and Cisco tools; documented findings in Jira and ServiceNow.</li>
+            </ul>
+          </div>
+
+          <div class="job">
+            <div class="job-head">
+              <div>
+                <h3>Security Intern</h3>
+                <p class="job-company">Tyler Technologies</p>
+              </div>
+              <span class="timeline-date">Apr 2021 &ndash; Apr 2022</span>
+            </div>
+            <ul class="clean-list">
+              <li>Continued supporting the Cyber Threat Intelligence (CTI) team following the acquisition of NIC; transitioned into a full-time security analyst role.</li>
+            </ul>
+          </div>
+
+          <div class="job">
+            <div class="job-head">
+              <div>
+                <h3>Security Intern</h3>
+                <p class="job-company">NIC Inc.</p>
+              </div>
+              <span class="timeline-date">Jun 2019 &ndash; Apr 2021</span>
+            </div>
+            <ul class="clean-list">
+              <li>Contributed to a daily company-wide intelligence brief, researching security news and advisories and summarizing emerging threats, vulnerabilities, and incidents.</li>
+            </ul>
           </div>
         </div>
-      </div>
-    </section>
 
-    <section class="section about-strip" id="about">
-      <div class="container">
-        <div class="section-head reveal">
-          <span class="section-eyebrow">Field notes</span>
-          <h2>At a glance</h2>
-        </div>
+        <div class="resume-block">
+          <h2 class="resume-heading">Technical skills &amp; automation</h2>
 
-        <div class="glance-grid">
-          <article class="card reveal">
-            <span class="card-label">Focus</span>
-            <p class="card-value">Security operations, detection &amp; response, and clear documentation.</p>
-            <p class="card-meta">4+ yrs full-time SOC &middot; ~3 yrs CTI internships</p>
-          </article>
-          <article class="card reveal">
-            <span class="card-label">Certification</span>
-            <p class="card-value">CompTIA Security+</p>
-            <p class="card-meta">Active February 2026 &ndash; February 2029</p>
-          </article>
-          <article class="card reveal">
-            <span class="card-label">Education</span>
-            <p class="card-value">B.S. in Cyber/Computer Forensics and Counterterrorism</p>
-            <p class="card-meta">University of Central Missouri &middot; Sep 2019 &ndash; Apr 2023</p>
-          </article>
-        </div>
+          <div class="skill-row">
+            <p class="skill-row-title">Automation &amp; querying</p>
+            <p class="resume-text">Python, Java, Perl, Bash, CQL; academic SQL. Developed Python and Java programs to simplify workflows; worked with Perl automated jobs and JSON parsing to integrate Recorded Future threat intelligence.</p>
+          </div>
 
-        <div class="training-note card reveal">
-          <span class="card-label">What I&rsquo;m looking for next</span>
-          <p>I am looking for SOC, security analyst, detection and response, GRC-adjacent, or technical support roles.</p>
-        </div>
-
-        <div class="training-note card reveal">
-          <span class="card-label">Additional learning &amp; training</span>
-          <p>Coursework in SQL, Python, and Java; Wireshark in school; Linux practice through CyberPatriot and Hack The Box; and hands-on PowerShell basics.</p>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" id="investigate">
-      <div class="container">
-        <div class="section-head reveal">
-          <span class="section-eyebrow">How I investigate</span>
-          <h2>Common alert walkthroughs</h2>
-          <p class="section-note">General examples of how I work through typical alerts. No company data is included.</p>
-        </div>
-
-        <div class="case-grid">
-          <article class="card case-card reveal">
-            <span class="card-label">01 / Phishing &amp; email</span>
-            <h3>Suspicious email report</h3>
-            <div class="before-after">
-              <div class="ba-block ba-before">
-                <span class="ba-tag">Before</span>
-                <p>A user forwards an email they think looks suspicious and asks if it is safe.</p>
-              </div>
-              <div class="ba-arrow" aria-hidden="true">&darr;</div>
-              <div class="ba-block ba-after">
-                <span class="ba-tag">After</span>
-                <p>I check the headers and links, run suspicious content in a sandbox, compare indicators against threat intel, write down what I found, and reply to the user with what to do next.</p>
-              </div>
-            </div>
-            <div class="chip-group case-tools">
-              <span class="chip">Proofpoint</span>
-              <span class="chip">Defender for Office 365</span>
-              <span class="chip">ANY.RUN</span>
-              <span class="chip">VirusTotal</span>
-            </div>
-          </article>
-
-          <article class="card case-card reveal">
-            <span class="card-label">02 / SIEM tuning</span>
-            <h3>Noisy rule trigger</h3>
-            <div class="before-after">
-              <div class="ba-block ba-before">
-                <span class="ba-tag">Before</span>
-                <p>A detection rule keeps firing on alerts that turn out to be normal activity.</p>
-              </div>
-              <div class="ba-arrow" aria-hidden="true">&darr;</div>
-              <div class="ba-block ba-after">
-                <span class="ba-tag">After</span>
-                <p>I pull the logs in CQL to see what set the rule off, spot the normal pattern causing the noise, adjust the logic, and write up why I recommended the change.</p>
-              </div>
-            </div>
-            <div class="chip-group case-tools">
-              <span class="chip">CrowdStrike Next-Gen SIEM</span>
-              <span class="chip">CQL</span>
-              <span class="chip">Documentation</span>
-            </div>
-          </article>
-
-          <article class="card case-card reveal">
-            <span class="card-label">03 / Cloud &amp; identity</span>
-            <h3>Suspicious activity &amp; sign-in</h3>
-            <div class="before-after">
-              <div class="ba-block ba-before">
-                <span class="ba-tag">Before</span>
-                <p>An AWS GuardDuty finding or unusual sign-in pops up without enough context.</p>
-              </div>
-              <div class="ba-arrow" aria-hidden="true">&darr;</div>
-              <div class="ba-block ba-after">
-                <span class="ba-tag">After</span>
-                <p>I check the sign-in and MFA logs, message the user to confirm whether it was them, keep the ticket updated, and escalate with a short summary if it needs follow-up.</p>
-              </div>
-            </div>
-            <div class="chip-group case-tools">
+          <div class="skill-row">
+            <p class="skill-row-title">Security &amp; collaboration</p>
+            <div class="chip-group">
+              <span class="chip">CrowdStrike Falcon</span>
+              <span class="chip">Falcon Next-Gen SIEM</span>
               <span class="chip">AWS GuardDuty</span>
               <span class="chip">Entra ID</span>
               <span class="chip">Okta</span>
-              <span class="chip">Jira</span>
-              <span class="chip">ServiceNow</span>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" id="experience">
-      <div class="container">
-        <div class="section-head reveal">
-          <span class="section-eyebrow">Career log</span>
-          <h2>Experience</h2>
-        </div>
-
-        <div class="timeline">
-          <article class="timeline-item reveal">
-            <div class="timeline-marker" aria-hidden="true"></div>
-            <div class="timeline-card card">
-              <div class="timeline-top">
-                <div>
-                  <h3>Associate Security Analyst</h3>
-                  <p class="timeline-company">Tyler Technologies</p>
-                </div>
-                <span class="timeline-date">April 2022 &ndash; December 2026</span>
-              </div>
-              <ul class="clean-list">
-                <li>Investigated alerts across endpoint, identity, email, cloud, and network tools (CrowdStrike Falcon, Microsoft Defender, AWS GuardDuty, Entra ID, Okta, Proofpoint, ANY.RUN, Palo Alto, and Cisco).</li>
-                <li>Used CQL in CrowdStrike Falcon Next-Gen SIEM to search logs, investigate rule triggers, and recommend tuning changes.</li>
-                <li>Contacted users to verify activity, managed tickets in Jira and ServiceNow, and escalated issues with clear handoff notes.</li>
-              </ul>
-            </div>
-          </article>
-
-          <article class="timeline-item reveal">
-            <div class="timeline-marker" aria-hidden="true"></div>
-            <div class="timeline-card card">
-              <div class="timeline-top">
-                <div>
-                  <h3>Security Intern</h3>
-                  <p class="timeline-company">Tyler Technologies</p>
-                </div>
-                <span class="timeline-date">April 2021 &ndash; April 2022</span>
-              </div>
-              <ul class="clean-list">
-                <li>Stayed on the Cyber Threat Intelligence (CTI) team after Tyler acquired NIC, continuing threat research and daily reporting.</li>
-              </ul>
-            </div>
-          </article>
-
-          <article class="timeline-item reveal">
-            <div class="timeline-marker" aria-hidden="true"></div>
-            <div class="timeline-card card">
-              <div class="timeline-top">
-                <div>
-                  <h3>Security Intern</h3>
-                  <p class="timeline-company">NIC Inc.</p>
-                </div>
-                <span class="timeline-date">June 2019 &ndash; April 2021</span>
-              </div>
-              <ul class="clean-list">
-                <li>Tracked security news and advisories and helped publish a daily company-wide CTI brief.</li>
-              </ul>
-            </div>
-          </article>
-        </div>
-
-        <div class="contrib-card card reveal">
-          <div class="contrib-head">
-            <span class="card-label">Automation &amp; scripting</span>
-            <h3>Other technical work</h3>
-          </div>
-          <ul class="clean-list">
-            <li>Wrote Python and Java scripts to cut down repetitive tasks, and used Bash on the job.</li>
-            <li>Worked on Perl jobs and JSON parsing to pull Recorded Future threat intel into security workflows.</li>
-          </ul>
-          <p class="section-note">Full bullet-by-bullet details are on my <a class="inline-link" href="resume.html">web resume</a>.</p>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" id="skills">
-      <div class="container">
-        <div class="section-head reveal">
-          <span class="section-eyebrow">Toolkit</span>
-          <h2>Technical skills</h2>
-        </div>
-
-        <div class="skills-grid skills-grid-multi">
-          <article class="card skill-card reveal">
-            <div class="skill-card-head">
-              <span class="card-label">01 / Endpoint</span>
-              <h3>Endpoint security</h3>
-            </div>
-            <div class="chip-group">
-              <span class="chip">CrowdStrike Falcon</span>
-              <span class="chip">Microsoft Defender</span>
-            </div>
-          </article>
-
-          <article class="card skill-card reveal">
-            <div class="skill-card-head">
-              <span class="card-label">02 / SIEM</span>
-              <h3>SIEM &amp; detection</h3>
-            </div>
-            <div class="chip-group">
-              <span class="chip">CrowdStrike Falcon Next-Gen SIEM</span>
-              <span class="chip">CQL</span>
-              <span class="chip">Log analysis</span>
-              <span class="chip">Detection rule development &amp; tuning</span>
-            </div>
-          </article>
-
-          <article class="card skill-card reveal">
-            <div class="skill-card-head">
-              <span class="card-label">03 / Cloud &amp; IAM</span>
-              <h3>Cloud &amp; identity</h3>
-            </div>
-            <div class="chip-group">
-              <span class="chip">AWS GuardDuty</span>
-              <span class="chip">Microsoft Entra ID</span>
-              <span class="chip">Okta</span>
-            </div>
-          </article>
-
-          <article class="card skill-card reveal">
-            <div class="skill-card-head">
-              <span class="card-label">04 / Email &amp; CTI</span>
-              <h3>Email security &amp; threat intel</h3>
-            </div>
-            <div class="chip-group">
               <span class="chip">Proofpoint</span>
-              <span class="chip">Microsoft Defender for Office 365</span>
+              <span class="chip">Defender for Office 365</span>
+              <span class="chip">Palo Alto</span>
+              <span class="chip">Cisco</span>
               <span class="chip">ANY.RUN</span>
               <span class="chip">VirusTotal</span>
               <span class="chip">Recorded Future</span>
-            </div>
-          </article>
-
-          <article class="card skill-card reveal">
-            <div class="skill-card-head">
-              <span class="card-label">05 / Network</span>
-              <h3>Network security</h3>
-            </div>
-            <div class="chip-group">
-              <span class="chip">Palo Alto</span>
-              <span class="chip">Cisco</span>
-              <span class="chip">TCP/IP</span>
-              <span class="chip">DNS</span>
-              <span class="chip">VPN</span>
-              <span class="chip">Firewall log analysis</span>
-            </div>
-          </article>
-
-          <article class="card skill-card reveal">
-            <div class="skill-card-head">
-              <span class="card-label">06 / Code</span>
-              <h3>Scripting &amp; automation</h3>
-            </div>
-            <div class="chip-group">
-              <span class="chip">Python</span>
-              <span class="chip">Java</span>
-              <span class="chip">Perl</span>
-              <span class="chip">Bash</span>
-              <span class="chip">JSON</span>
-              <span class="chip">PowerShell (foundational)</span>
-            </div>
-          </article>
-
-          <article class="card skill-card skill-card-wide reveal">
-            <div class="skill-card-head">
-              <span class="card-label">07 / Operations</span>
-              <h3>Ticketing &amp; documentation</h3>
-            </div>
-            <div class="chip-group">
               <span class="chip">Jira</span>
               <span class="chip">ServiceNow</span>
               <span class="chip">Confluence</span>
               <span class="chip">SharePoint</span>
             </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" id="interests">
-      <div class="container">
-        <div class="section-head reveal">
-          <span class="section-eyebrow">Outside work</span>
-          <h2>Hobbies &amp; favorites</h2>
-        </div>
-
-        <div class="interests-grid interests-grid-three" id="interests-grid">
-          <article class="card interest-card reveal">
-            <div class="interest-visual sigil-switcher-wrap">
-              <svg id="mini-sigil" viewBox="0 0 120 120" fill="none" aria-label="Small sketch">
-                <!-- Populated by script.js -->
-              </svg>
-              <button class="sigil-cycle-btn" id="sigil-cycle-btn" type="button">
-                Sketch: <span id="sigil-motif-name">Spore stem</span>
-              </button>
-            </div>
-            <h3>Art</h3>
-            <p>I like making art in my free time.</p>
-          </article>
-
-          <article class="card interest-card reveal">
-            <div class="interest-icon" aria-hidden="true">
-              <svg viewBox="0 0 48 48" fill="none">
-                <rect x="8" y="16" width="32" height="18" rx="8" stroke="#dfc059" stroke-width="1.4" fill="rgba(223,192,89,0.06)" />
-                <line x1="16" y1="22" x2="16" y2="28" stroke="#869674" stroke-width="1.5" />
-                <line x1="13" y1="25" x2="19" y2="25" stroke="#869674" stroke-width="1.5" />
-                <circle cx="31" cy="23" r="1.6" fill="#dfc059" />
-                <circle cx="34" cy="27" r="1.6" fill="#869674" />
-              </svg>
-            </div>
-            <h3>Video games</h3>
-            <p>I play video games to unwind when I am off work.</p>
-          </article>
-
-          <article class="card interest-card reveal">
-            <div class="interest-icon" aria-hidden="true">
-              <svg viewBox="0 0 48 48" fill="none">
-                <path d="M12 22 L17 12 L22 19 H26 L31 12 L36 22 C36 31 30 37 24 37 C18 37 12 31 12 22 Z" stroke="#dfc059" stroke-width="1.4" fill="rgba(223,192,89,0.06)" />
-                <circle cx="19" cy="25" r="1.5" fill="#dfc059" />
-                <circle cx="29" cy="25" r="1.5" fill="#dfc059" />
-                <path d="M21 30 Q24 32 27 30" stroke="#869674" stroke-width="1.3" fill="none" />
-              </svg>
-            </div>
-            <h3>Animals</h3>
-            <p>Red pandas are my favorite animal, and I like snakes too. At home I have three cats.</p>
-            <div class="chip-group fav-chips">
-              <span class="chip">Red pandas</span>
-              <span class="chip">Snakes</span>
-              <span class="chip">Three cats</span>
-            </div>
-          </article>
-        </div>
-
-        <div class="shelf-wrap reveal">
-          <div class="shelf-head">
-            <span class="card-label">Meet the three cats</span>
-            <p>Sammy, Beans, and Ponyo. Click any card to see more photos.</p>
-          </div>
-          <div class="shelf-grid cat-grid">
-            <button class="shelf-item cat-card" type="button" data-cat="sammy" aria-label="Show next photo of Sammy">
-              <div class="cat-photo-wrap">
-                <img class="cat-photo" src="assets/cats/sammy-1.jpg" alt="Sammy, orange fluffy cat" loading="lazy" />
-                <span class="cat-counter" aria-hidden="true">1 / 5</span>
-              </div>
-              <div class="cat-meta">
-                <strong>Sammy</strong>
-                <span class="shelf-tag">Orange</span>
-              </div>
-            </button>
-
-            <button class="shelf-item cat-card" type="button" data-cat="beans" aria-label="Show next photo of Beans">
-              <div class="cat-photo-wrap">
-                <img class="cat-photo" src="assets/cats/beans-1.jpg" alt="Beans, black cat wearing a pink collar" loading="lazy" />
-                <span class="cat-counter" aria-hidden="true">1 / 2</span>
-              </div>
-              <div class="cat-meta">
-                <strong>Beans</strong>
-                <span class="shelf-tag">Black</span>
-              </div>
-            </button>
-
-            <button class="shelf-item cat-card" type="button" data-cat="ponyo" aria-label="Show next photo of Ponyo">
-              <div class="cat-photo-wrap">
-                <img class="cat-photo" src="assets/cats/ponyo-1.jpg" alt="Ponyo, black and white cat in golden sunlight" loading="lazy" />
-                <span class="cat-counter" aria-hidden="true">1 / 5</span>
-              </div>
-              <div class="cat-meta">
-                <strong>Ponyo</strong>
-                <span class="shelf-tag">Black &amp; white</span>
-              </div>
-            </button>
           </div>
         </div>
-      </div>
-    </section>
 
-    <section class="section contact-section" id="links">
-      <div class="container">
-        <div class="contact-card card reveal">
-          <div class="contact-copy">
-            <span class="section-eyebrow">Links &amp; contact</span>
-            <h2>Get in touch</h2>
-            <p>If you are hiring or want to connect, email or message me on LinkedIn.</p>
+        <div class="resume-block">
+          <h2 class="resume-heading">Education &amp; certification</h2>
+
+          <div class="edu-row">
+            <div>
+              <strong>University of Central Missouri &middot; B.S.</strong>
+              <p class="resume-muted">Cyber/Computer Forensics and Counterterrorism</p>
+            </div>
+            <span class="timeline-date">Apr 2023</span>
           </div>
 
-          <div class="contact-links">
-            <a class="contact-slot contact-link" href="mailto:strull138@gmail.com">
-              <span class="card-label">Email</span>
-              <span class="contact-value">strull138@gmail.com</span>
-            </a>
-            <a class="contact-slot contact-link" href="https://www.linkedin.com/in/strull/" target="_blank" rel="noopener noreferrer">
-              <span class="card-label">LinkedIn</span>
-              <span class="contact-value">linkedin.com/in/strull</span>
-            </a>
-            <a class="contact-slot contact-link" href="https://github.com/sillygoose138" target="_blank" rel="noopener noreferrer">
-              <span class="card-label">GitHub</span>
-              <span class="contact-value">github.com/sillygoose138</span>
-            </a>
-            <div class="contact-slot">
-              <span class="card-label">Social / art / other</span>
-              <span class="contact-placeholder">Open slot for additional links</span>
+          <div class="edu-row">
+            <div>
+              <strong>CompTIA Security+ (active)</strong>
             </div>
+            <span class="timeline-date">Feb 2026 &ndash; Feb 2029</span>
           </div>
         </div>
-      </div>
-    </section>
+      </section>
+    </div>
+
+    <!-- Right sidebar: personal info, links & cats -->
+    <aside class="side-col" id="side" aria-label="Personal info and links">
+      <section class="card side-card reveal is-visible">
+        <span class="card-label">Links</span>
+        <div class="side-links">
+          <a class="side-link" href="mailto:strull138@gmail.com">
+            <span>Email</span>
+            <span class="side-link-val">strull138@gmail.com</span>
+          </a>
+          <a class="side-link" href="https://www.linkedin.com/in/strull/" target="_blank" rel="noopener noreferrer">
+            <span>LinkedIn</span>
+            <span class="side-link-val">in/strull</span>
+          </a>
+          <a class="side-link" href="https://github.com/sillygoose138" target="_blank" rel="noopener noreferrer">
+            <span>GitHub</span>
+            <span class="side-link-val">sillygoose138</span>
+          </a>
+          <a class="side-link" href="resume.html">
+            <span>Print resume</span>
+            <span class="side-link-val">Save as PDF</span>
+          </a>
+        </div>
+      </section>
+
+      <section class="card side-card reveal is-visible">
+        <span class="card-label">Hobbies &amp; favorites</span>
+        <div class="chip-group side-chips">
+          <span class="chip">Video games</span>
+          <span class="chip">Art</span>
+          <span class="chip">Red pandas</span>
+          <span class="chip">Snakes</span>
+          <span class="chip">Three cats</span>
+        </div>
+        <div class="mini-sketch-box">
+          <svg id="mini-sigil" viewBox="0 0 120 120" fill="none" aria-label="Small sketch"></svg>
+          <button class="sigil-cycle-btn" id="sigil-cycle-btn" type="button">
+            Sketch: <span id="sigil-motif-name">Spore stem</span>
+          </button>
+        </div>
+      </section>
+
+      <section class="card side-card reveal is-visible">
+        <div class="cats-head">
+          <span class="card-label">My cats</span>
+          <span class="cats-hint">Click to cycle photos</span>
+        </div>
+        <div class="side-cats">
+          <button class="cat-card" type="button" data-cat="sammy" aria-label="Show next photo of Sammy">
+            <div class="cat-photo-wrap">
+              <img class="cat-photo" src="assets/cats/sammy-1.jpg" alt="Sammy, orange fluffy cat" loading="lazy" />
+              <span class="cat-counter" aria-hidden="true">1 / 5</span>
+            </div>
+            <div class="cat-meta">
+              <strong>Sammy</strong>
+              <span class="shelf-tag">Orange</span>
+            </div>
+          </button>
+
+          <button class="cat-card" type="button" data-cat="beans" aria-label="Show next photo of Beans">
+            <div class="cat-photo-wrap">
+              <img class="cat-photo" src="assets/cats/beans-1.jpg" alt="Beans, black cat wearing a pink collar" loading="lazy" />
+              <span class="cat-counter" aria-hidden="true">1 / 2</span>
+            </div>
+            <div class="cat-meta">
+              <strong>Beans</strong>
+              <span class="shelf-tag">Black</span>
+            </div>
+          </button>
+
+          <button class="cat-card" type="button" data-cat="ponyo" aria-label="Show next photo of Ponyo">
+            <div class="cat-photo-wrap">
+              <img class="cat-photo" src="assets/cats/ponyo-1.jpg" alt="Ponyo, black and white cat in golden sunlight" loading="lazy" />
+              <span class="cat-counter" aria-hidden="true">1 / 5</span>
+            </div>
+            <div class="cat-meta">
+              <strong>Ponyo</strong>
+              <span class="shelf-tag">Black &amp; white</span>
+            </div>
+          </button>
+        </div>
+      </section>
+    </aside>
   </main>
 
   <footer class="site-footer">
@@ -500,6 +254,6 @@
     </div>
   </footer>
 
-  <script src="script.js?v=6"></script>
+  <script src="script.js?v=9"></script>
 </body>
 </html>

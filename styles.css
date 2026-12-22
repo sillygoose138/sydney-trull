@@ -289,7 +289,7 @@ header, main, footer {
 
 .organic-frame {
   width: 100%;
-  max-width: 390px;
+  max-width: 380px;
   transition: transform 0.28s ease-out;
   will-change: transform;
   animation: organicFloat 8.5s ease-in-out infinite;
@@ -298,11 +298,15 @@ header, main, footer {
 .hero-psylo-img {
   display: block;
   width: 100%;
+  max-width: 380px;
+  max-height: 540px;
+  object-fit: contain;
   height: auto;
+  margin: 0 auto;
   border-radius: 18px;
   mix-blend-mode: lighten;
-  -webkit-mask-image: radial-gradient(ellipse 84% 88% at 50% 50%, #000 62%, transparent 100%);
-  mask-image: radial-gradient(ellipse 84% 88% at 50% 50%, #000 62%, transparent 100%);
+  -webkit-mask-image: radial-gradient(ellipse 76% 84% at 50% 50%, #000 54%, transparent 96%);
+  mask-image: radial-gradient(ellipse 76% 84% at 50% 50%, #000 54%, transparent 96%);
 }
 
 @keyframes organicFloat {

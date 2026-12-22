@@ -76,41 +76,57 @@
     });
   });
 
-  // Mini interactive psylosigilism motif switcher
+  // Mini interactive woodland psylosigilism motif switcher
   const motifs = [
     {
-      name: "Canopy",
+      name: "Spore Stem",
       svg: `
-        <circle cx="60" cy="60" r="46" stroke="#8ea48d" stroke-width="1" stroke-dasharray="2 5" opacity="0.7" />
-        <path d="M36 62 C36 38, 84 38, 84 62 Z" stroke="#e8c547" stroke-width="1.4" fill="rgba(232,197,71,0.08)" />
-        <line x1="60" y1="24" x2="60" y2="96" stroke="#e8c547" stroke-width="1.2" />
-        <path d="M60 76 Q46 72 42 64 Q53 67 60 76 Z" stroke="#8ea48d" stroke-width="1.1" fill="rgba(142,164,141,0.18)" />
-        <path d="M60 76 Q74 72 78 64 Q67 67 60 76 Z" stroke="#8ea48d" stroke-width="1.1" fill="rgba(142,164,141,0.18)" />
-        <circle cx="60" cy="52" r="3" fill="#f5d86c" />
+        <path d="M60 106 C58 84, 44 74, 52 54 C57 42, 62 34, 60 24" stroke="#dfc059" stroke-width="5.5" stroke-linecap="round" fill="none" />
+        <ellipse cx="53" cy="68" rx="2.6" ry="5.5" transform="rotate(-18 53 68)" fill="#0e130f" />
+        <ellipse cx="56" cy="54" rx="2" ry="3.8" transform="rotate(14 56 54)" fill="#ede7d9" opacity="0.88" />
+        <path d="M38 38 C42 18, 78 18, 82 38 Q60 44 38 38 Z" stroke="#dfc059" stroke-width="1.8" fill="rgba(223,192,89,0.2)" />
+        <line x1="48" y1="39" x2="58" y2="45" stroke="#ede7d9" stroke-width="0.9" opacity="0.65" />
+        <line x1="72" y1="39" x2="62" y2="45" stroke="#ede7d9" stroke-width="0.9" opacity="0.65" />
+        <path d="M54 84 C36 80, 28 66, 36 58 C41 53, 45 58, 41 63" stroke="#869674" stroke-width="1.7" stroke-linecap="round" fill="none" />
+        <path d="M60 74 C78 72, 88 58, 84 48 C81 42, 75 47, 77 53" stroke="#869674" stroke-width="1.5" stroke-linecap="round" fill="none" />
+        <circle cx="30" cy="40" r="2.1" fill="#ede7d9" opacity="0.85" />
+        <circle cx="92" cy="34" r="1.8" fill="#dfc059" opacity="0.85" />
+        <circle cx="88" cy="78" r="2.3" fill="#b66d48" opacity="0.85" />
+        <path d="M24 26 L25.4 29.6 L29 31 L25.4 32.4 L24 36 L22.6 32.4 L19 31 L22.6 29.6 Z" fill="#ede7d9" opacity="0.85" />
       `,
     },
     {
-      name: "Mycelium",
+      name: "Fiddlehead",
       svg: `
-        <polygon points="60,16 96,38 96,82 60,104 24,82 24,38" stroke="#8ea48d" stroke-width="1.1" opacity="0.7" fill="none" />
-        <line x1="60" y1="16" x2="60" y2="104" stroke="#e8c547" stroke-width="1" opacity="0.6" />
-        <line x1="24" y1="38" x2="96" y2="82" stroke="#e8c547" stroke-width="1" opacity="0.6" />
-        <line x1="96" y1="38" x2="24" y2="82" stroke="#e8c547" stroke-width="1" opacity="0.6" />
-        <circle cx="60" cy="60" r="10" stroke="#e8c547" stroke-width="1.3" fill="rgba(232,197,71,0.1)" />
-        <circle cx="60" cy="60" r="2.8" fill="#f5d86c" />
-        <circle cx="60" cy="16" r="2.5" fill="#e8c547" />
-        <circle cx="60" cy="104" r="2.5" fill="#e8c547" />
+        <path d="M36 102 C52 94, 48 76, 62 62 C78 46, 86 28, 70 20 C56 13, 44 26, 48 39 C51 49, 63 50, 67 42 C70 36, 65 30, 59 32" stroke="#dfc059" stroke-width="4.2" stroke-linecap="round" fill="none" />
+        <circle cx="57" cy="67" r="2.2" fill="#0e130f" />
+        <circle cx="67" cy="57" r="1.8" fill="#ede7d9" opacity="0.9" />
+        <path d="M52 80 C34 78, 22 68, 20 56" stroke="#869674" stroke-width="1.5" stroke-linecap="round" fill="none" />
+        <path d="M40 76 C36 69, 31 68, 30 74 Z" fill="#869674" opacity="0.85" />
+        <path d="M31 70 C27 63, 22 62, 22 68 Z" fill="#869674" opacity="0.8" />
+        <path d="M64 78 C80 82, 92 76, 98 66" stroke="#dfc059" stroke-width="1.6" stroke-linecap="round" fill="none" />
+        <circle cx="88" cy="48" r="2.2" fill="#ede7d9" opacity="0.8" />
+        <circle cx="28" cy="40" r="2" fill="#b66d48" opacity="0.85" />
+        <circle cx="42" cy="18" r="1.7" fill="#dfc059" opacity="0.8" />
+        <path d="M90 22 L91.2 25.2 L94.4 26.4 L91.2 27.6 L90 30.8 L88.8 27.6 L85.6 26.4 L88.8 25.2 Z" fill="#ede7d9" opacity="0.85" />
       `,
     },
     {
-      name: "Lantern",
+      name: "Cluster",
       svg: `
-        <circle cx="60" cy="60" r="42" stroke="#e8c547" stroke-width="1" opacity="0.55" />
-        <path d="M40 48 A24 24 0 1 0 80 48 A19 19 0 1 1 40 48 Z" stroke="#e8c547" stroke-width="1.3" fill="rgba(232,197,71,0.08)" />
-        <polygon points="60,26 76,60 60,94 44,60" stroke="#8ea48d" stroke-width="1.2" fill="none" />
-        <circle cx="60" cy="60" r="4" fill="#f5d86c" />
-        <line x1="16" y1="60" x2="32" y2="60" stroke="#e8c547" stroke-width="1" opacity="0.65" />
-        <line x1="88" y1="60" x2="104" y2="60" stroke="#e8c547" stroke-width="1" opacity="0.65" />
+        <path d="M58 104 C56 84, 38 72, 34 52" stroke="#dfc059" stroke-width="3.6" stroke-linecap="round" fill="none" />
+        <path d="M58 104 C62 82, 62 60, 62 42" stroke="#dfc059" stroke-width="4.5" stroke-linecap="round" fill="none" />
+        <path d="M58 104 C66 86, 82 76, 86 58" stroke="#869674" stroke-width="2.8" stroke-linecap="round" fill="none" />
+        <ellipse cx="61" cy="70" rx="2.2" ry="4.5" fill="#0e130f" />
+        <ellipse cx="60" cy="57" rx="1.8" ry="3.2" fill="#ede7d9" opacity="0.9" />
+        <path d="M22 54 C24 38, 44 38, 46 54 Q34 58 22 54 Z" stroke="#b66d48" stroke-width="1.5" fill="rgba(182,109,72,0.22)" />
+        <path d="M44 44 C48 22, 76 22, 80 44 Q62 50 44 44 Z" stroke="#dfc059" stroke-width="1.7" fill="rgba(223,192,89,0.24)" />
+        <path d="M74 60 C77 48, 95 48, 98 60 Q86 64 74 60 Z" stroke="#869674" stroke-width="1.4" fill="rgba(134,150,116,0.22)" />
+        <circle cx="52" cy="36" r="1.4" fill="#ede7d9" />
+        <circle cx="68" cy="34" r="1.3" fill="#ede7d9" />
+        <circle cx="28" cy="28" r="1.8" fill="#dfc059" opacity="0.85" />
+        <circle cx="92" cy="38" r="2" fill="#ede7d9" opacity="0.8" />
+        <path d="M90 18 L91.1 21 L94.1 22.1 L91.1 23.2 L90 26.2 L88.9 23.2 L85.9 22.1 L88.9 21 Z" fill="#dfc059" opacity="0.9" />
       `,
     },
   ];

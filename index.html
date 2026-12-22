@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=6" />
+  <link rel="stylesheet" href="styles.css?v=7" />
 </head>
 <body>
   <div class="psylo-bg" aria-hidden="true"></div>
@@ -51,14 +51,14 @@
         <div class="hero-copy reveal">
           <div class="status-pill">
             <span class="status-dot" aria-hidden="true"></span>
-            <span>Carlinville, IL &middot; Security operations &middot; Detection &amp; response</span>
+            <span>Carlinville, IL &middot; Security operations</span>
           </div>
 
           <h1 class="hero-title">Sydney Trull</h1>
-          <p class="hero-tagline">Cybersecurity analyst, curious mind, drawn to the woods.</p>
+          <p class="hero-tagline">Cybersecurity analyst</p>
 
           <p class="hero-lead">
-            CompTIA Security+ certified analyst with over four years of full-time security operations experience and nearly three years in cyber threat intelligence internships. I investigate endpoint, identity, email, cloud, and network alerts, tune SIEM detections, automate repetitive workflows, and write clear findings. Outside the terminal, I gravitate toward psylosigilism, quiet forests, and cottagecore details.
+            I have spent over four years working full time in security operations and nearly three years in threat intelligence internships. Most of my day-to-day work is investigating alerts across endpoint, identity, email, cloud, and network tools, tuning SIEM rules, and writing clear notes for handoffs and end users. I also hold CompTIA Security+.
           </p>
 
           <div class="hero-actions">
@@ -97,12 +97,12 @@
 
         <div class="training-note card reveal">
           <span class="card-label">What I&rsquo;m looking for next</span>
-          <p>Open to SOC, security analyst, detection &amp; response, GRC-adjacent, and technical support roles where clear investigation, documentation, and teamwork matter.</p>
+          <p>I am looking for SOC, security analyst, detection and response, GRC-adjacent, or technical support roles.</p>
         </div>
 
         <div class="training-note card reveal">
           <span class="card-label">Additional learning &amp; training</span>
-          <p>Academic coursework in SQL, Python, and Java; Wireshark in an educational setting; Linux experience through CyberPatriot and Hack The Box; PowerShell fundamentals through hands-on training.</p>
+          <p>Coursework in SQL, Python, and Java; Wireshark in school; Linux practice through CyberPatriot and Hack The Box; and hands-on PowerShell basics.</p>
         </div>
       </div>
     </section>
@@ -111,23 +111,23 @@
       <div class="container">
         <div class="section-head reveal">
           <span class="section-eyebrow">How I investigate</span>
-          <h2>From noisy alert to clear outcome</h2>
-          <p class="section-note">Sanitized, illustrative workflow examples showing how I approach triage, detection tuning, and handoffs. No confidential employer data or internal specifics.</p>
+          <h2>Common alert walkthroughs</h2>
+          <p class="section-note">General examples of how I work through typical alerts. No company data is included.</p>
         </div>
 
         <div class="case-grid">
           <article class="card case-card reveal">
-            <span class="card-label">01 / Phishing &amp; email triage</span>
+            <span class="card-label">01 / Phishing &amp; email</span>
             <h3>Suspicious email report</h3>
             <div class="before-after">
               <div class="ba-block ba-before">
                 <span class="ba-tag">Before</span>
-                <p>A user reports an unexpected email with an unfamiliar sender, link, or attachment and wants to know if it is safe.</p>
+                <p>A user forwards an email they think looks suspicious and asks if it is safe.</p>
               </div>
               <div class="ba-arrow" aria-hidden="true">&darr;</div>
               <div class="ba-block ba-after">
                 <span class="ba-tag">After</span>
-                <p>Checked email details, ran suspicious content in a sandbox, cross-checked indicators against threat intel, documented the verdict, and sent the user plain-language next steps.</p>
+                <p>I check the headers and links, run suspicious content in a sandbox, compare indicators against threat intel, write down what I found, and reply to the user with what to do next.</p>
               </div>
             </div>
             <div class="chip-group case-tools">
@@ -139,17 +139,17 @@
           </article>
 
           <article class="card case-card reveal">
-            <span class="card-label">02 / SIEM detection tuning</span>
+            <span class="card-label">02 / SIEM tuning</span>
             <h3>Noisy rule trigger</h3>
             <div class="before-after">
               <div class="ba-block ba-before">
                 <span class="ba-tag">Before</span>
-                <p>A detection rule triggers repeatedly on activity that takes manual digging to separate expected behavior from potential risk.</p>
+                <p>A detection rule keeps firing on alerts that turn out to be normal activity.</p>
               </div>
               <div class="ba-arrow" aria-hidden="true">&darr;</div>
               <div class="ba-block ba-after">
                 <span class="ba-tag">After</span>
-                <p>Searched logs with CQL to trace why the rule fired, spotted the recurring benign pattern, refined the rule logic, and documented clear tuning recommendations.</p>
+                <p>I pull the logs in CQL to see what set the rule off, spot the normal pattern causing the noise, adjust the logic, and write up why I recommended the change.</p>
               </div>
             </div>
             <div class="chip-group case-tools">
@@ -160,17 +160,17 @@
           </article>
 
           <article class="card case-card reveal">
-            <span class="card-label">03 / Cloud &amp; identity handoff</span>
+            <span class="card-label">03 / Cloud &amp; identity</span>
             <h3>Suspicious activity &amp; sign-in</h3>
             <div class="before-after">
               <div class="ba-block ba-before">
                 <span class="ba-tag">Before</span>
-                <p>An AWS GuardDuty finding or unusual sign-in event comes in without enough context to tell legitimate work from account misuse.</p>
+                <p>An AWS GuardDuty finding or unusual sign-in pops up without enough context.</p>
               </div>
               <div class="ba-arrow" aria-hidden="true">&darr;</div>
               <div class="ba-block ba-after">
                 <span class="ba-tag">After</span>
-                <p>Reviewed authentication and MFA events, reached out to verify the activity, tracked the investigation cleanly, and escalated with concise handoff context when further response was needed.</p>
+                <p>I check the sign-in and MFA logs, message the user to confirm whether it was them, keep the ticket updated, and escalate with a short summary if it needs follow-up.</p>
               </div>
             </div>
             <div class="chip-group case-tools">
@@ -370,78 +370,54 @@
 
     <section class="section" id="interests">
       <div class="container">
-        <div class="section-head section-head-row reveal">
-          <div>
-            <span class="section-eyebrow">Life outside the SOC</span>
-            <h2>Art, games &amp; favorites</h2>
-          </div>
-
-          <div class="filter-bar" role="tablist" aria-label="Filter life and hobbies">
-            <button class="filter-btn is-active" type="button" data-filter="all" role="tab" aria-selected="true">All</button>
-            <button class="filter-btn" type="button" data-filter="art" role="tab" aria-selected="false">Art &amp; nature</button>
-            <button class="filter-btn" type="button" data-filter="games" role="tab" aria-selected="false">Games &amp; animals</button>
-          </div>
+        <div class="section-head reveal">
+          <span class="section-eyebrow">Outside work</span>
+          <h2>Hobbies &amp; favorites</h2>
         </div>
 
-        <div class="interests-grid" id="interests-grid">
-          <article class="card interest-card reveal" data-category="art">
+        <div class="interests-grid interests-grid-three" id="interests-grid">
+          <article class="card interest-card reveal">
             <div class="interest-visual sigil-switcher-wrap">
-              <svg id="mini-sigil" viewBox="0 0 120 120" fill="none" aria-label="Interactive sigil sketch">
+              <svg id="mini-sigil" viewBox="0 0 120 120" fill="none" aria-label="Small sketch">
                 <!-- Populated by script.js -->
               </svg>
               <button class="sigil-cycle-btn" id="sigil-cycle-btn" type="button">
-                Motif: <span id="sigil-motif-name">Spore stem</span>
+                Sketch: <span id="sigil-motif-name">Spore stem</span>
               </button>
             </div>
-            <span class="card-label">Art &amp; nature</span>
-            <h3>Art &amp; psylosigilism</h3>
-            <p>I make art and love woodland psylosigilism: entangling fungi, coiled fern fiddleheads, swirling organic ribbons, cellular cutouts, and floating spore dots. Click the motif button to cycle through a few hand-drawn-style sketches.</p>
+            <h3>Art</h3>
+            <p>I like making art in my free time.</p>
           </article>
 
-          <article class="card interest-card reveal" data-category="art">
+          <article class="card interest-card reveal">
             <div class="interest-icon" aria-hidden="true">
               <svg viewBox="0 0 48 48" fill="none">
-                <path d="M24 8 L34 24 H14 Z" stroke="#e8c547" stroke-width="1.4" fill="rgba(232,197,71,0.08)" />
-                <path d="M24 18 L37 35 H11 Z" stroke="#8ea48d" stroke-width="1.4" fill="rgba(142,164,141,0.1)" />
-                <line x1="24" y1="35" x2="24" y2="42" stroke="#e8c547" stroke-width="1.4" />
+                <rect x="8" y="16" width="32" height="18" rx="8" stroke="#dfc059" stroke-width="1.4" fill="rgba(223,192,89,0.06)" />
+                <line x1="16" y1="22" x2="16" y2="28" stroke="#869674" stroke-width="1.5" />
+                <line x1="13" y1="25" x2="19" y2="25" stroke="#869674" stroke-width="1.5" />
+                <circle cx="31" cy="23" r="1.6" fill="#dfc059" />
+                <circle cx="34" cy="27" r="1.6" fill="#869674" />
               </svg>
             </div>
-            <span class="card-label">Art &amp; nature</span>
-            <h3>Forests, cottagecore &amp; yellow</h3>
-            <p>Quiet woodland tones, moss, warm lamplight, and cottagecore details balance out screen-heavy security work. Yellow is my favorite color, so it runs through the accents across this site.</p>
-          </article>
-
-          <article class="card interest-card reveal" data-category="games">
-            <div class="interest-icon" aria-hidden="true">
-              <svg viewBox="0 0 48 48" fill="none">
-                <rect x="8" y="16" width="32" height="18" rx="8" stroke="#e8c547" stroke-width="1.4" fill="rgba(232,197,71,0.06)" />
-                <line x1="16" y1="22" x2="16" y2="28" stroke="#8ea48d" stroke-width="1.5" />
-                <line x1="13" y1="25" x2="19" y2="25" stroke="#8ea48d" stroke-width="1.5" />
-                <circle cx="31" cy="23" r="1.6" fill="#e8c547" />
-                <circle cx="34" cy="27" r="1.6" fill="#8ea48d" />
-              </svg>
-            </div>
-            <span class="card-label">Games &amp; animals</span>
             <h3>Video games</h3>
-            <p>Playing video games is one of my main ways to unwind after investigating alerts all day. Favorite titles and screenshots can drop right in here whenever I want to expand this card.</p>
+            <p>I play video games to unwind when I am off work.</p>
           </article>
 
-          <article class="card interest-card reveal" data-category="games">
+          <article class="card interest-card reveal">
             <div class="interest-icon" aria-hidden="true">
               <svg viewBox="0 0 48 48" fill="none">
-                <path d="M12 22 L17 12 L22 19 H26 L31 12 L36 22 C36 31 30 37 24 37 C18 37 12 31 12 22 Z" stroke="#e8c547" stroke-width="1.4" fill="rgba(232,197,71,0.06)" />
-                <circle cx="19" cy="25" r="1.5" fill="#e8c547" />
-                <circle cx="29" cy="25" r="1.5" fill="#e8c547" />
-                <path d="M21 30 Q24 32 27 30" stroke="#8ea48d" stroke-width="1.3" fill="none" />
+                <path d="M12 22 L17 12 L22 19 H26 L31 12 L36 22 C36 31 30 37 24 37 C18 37 12 31 12 22 Z" stroke="#dfc059" stroke-width="1.4" fill="rgba(223,192,89,0.06)" />
+                <circle cx="19" cy="25" r="1.5" fill="#dfc059" />
+                <circle cx="29" cy="25" r="1.5" fill="#dfc059" />
+                <path d="M21 30 Q24 32 27 30" stroke="#869674" stroke-width="1.3" fill="none" />
               </svg>
             </div>
-            <span class="card-label">Games &amp; animals</span>
-            <h3>Red pandas, snakes &amp; cats</h3>
-            <p>Red pandas are my favorite animal, I like snakes, and I am a big cat person with three cats at home.</p>
+            <h3>Animals</h3>
+            <p>Red pandas are my favorite animal, and I like snakes too. At home I have three cats.</p>
             <div class="chip-group fav-chips">
-              <span class="chip">Favorite animal: red panda</span>
-              <span class="chip">Also love: snakes</span>
-              <span class="chip">At home: three cats</span>
+              <span class="chip">Red pandas</span>
+              <span class="chip">Snakes</span>
+              <span class="chip">Three cats</span>
             </div>
           </article>
         </div>
@@ -459,7 +435,7 @@
               </div>
               <div class="cat-meta">
                 <strong>Sammy</strong>
-                <span class="shelf-tag">Orange floof</span>
+                <span class="shelf-tag">Orange</span>
               </div>
             </button>
 
@@ -470,7 +446,7 @@
               </div>
               <div class="cat-meta">
                 <strong>Beans</strong>
-                <span class="shelf-tag">Black cat</span>
+                <span class="shelf-tag">Black</span>
               </div>
             </button>
 
@@ -494,8 +470,8 @@
         <div class="contact-card card reveal">
           <div class="contact-copy">
             <span class="section-eyebrow">Links &amp; contact</span>
-            <h2>Find me &amp; say hello</h2>
-            <p>Want to talk about security operations, detection &amp; response, or other cybersecurity roles? Feel free to reach out through email or LinkedIn.</p>
+            <h2>Get in touch</h2>
+            <p>If you are hiring or want to connect, email or message me on LinkedIn.</p>
           </div>
 
           <div class="contact-links">

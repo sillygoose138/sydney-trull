@@ -1052,6 +1052,245 @@ header, main, footer {
   color: var(--text-dim);
 }
 
+/* Two-column concise resume + personal sidebar layout */
+.page-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.85fr) minmax(260px, 1fr);
+  gap: 28px;
+  padding-top: 32px;
+  padding-bottom: 44px;
+  align-items: start;
+}
+
+.main-col,
+.side-col {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.resume-card {
+  padding: 32px 34px;
+}
+
+.resume-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  padding-bottom: 20px;
+  margin-bottom: 22px;
+  border-bottom: 1px solid rgba(134, 150, 116, 0.24);
+}
+
+.resume-top .hero-title {
+  font-size: clamp(2rem, 4vw, 2.75rem);
+  line-height: 1.08;
+}
+
+.role-subtitle {
+  margin: 5px 0 6px;
+  color: var(--yellow);
+  font-size: 1.02rem;
+  font-weight: 500;
+}
+
+.contact-inline {
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+
+.btn-sm {
+  padding: 8px 14px;
+  font-size: 0.85rem;
+}
+
+.resume-block {
+  margin-bottom: 26px;
+}
+
+.resume-block:last-child {
+  margin-bottom: 0;
+}
+
+.resume-heading {
+  margin: 0 0 12px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid rgba(223, 192, 89, 0.26);
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  color: var(--yellow);
+}
+
+.resume-text {
+  margin: 0;
+  font-size: 0.95rem;
+  color: var(--text-muted);
+}
+
+.resume-muted {
+  margin: 2px 0 0;
+  font-size: 0.89rem;
+  color: var(--text-dim);
+}
+
+.job {
+  margin-bottom: 20px;
+}
+
+.job:last-child {
+  margin-bottom: 0;
+}
+
+.job-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 8px;
+}
+
+.job-head h3 {
+  margin: 0;
+  font-size: 1.04rem;
+  color: var(--text);
+}
+
+.job-company {
+  margin: 2px 0 0;
+  font-size: 0.9rem;
+  color: var(--yellow);
+}
+
+.skill-row {
+  margin-bottom: 14px;
+}
+
+.skill-row:last-child {
+  margin-bottom: 0;
+}
+
+.skill-row-title {
+  margin: 0 0 6px;
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.edu-row {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 12px;
+}
+
+.edu-row:last-child {
+  margin-bottom: 0;
+}
+
+/* Sidebar */
+.side-card {
+  padding: 20px 22px;
+}
+
+.side-links {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.side-link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 9px 12px;
+  border-radius: var(--radius-sm);
+  border: 1px solid rgba(134, 150, 116, 0.24);
+  background: rgba(14, 19, 15, 0.55);
+  color: var(--text);
+  text-decoration: none;
+  font-size: 0.88rem;
+  transition: border-color 0.2s ease, background 0.2s ease;
+}
+
+.side-link:hover {
+  border-color: var(--yellow);
+  background: rgba(223, 192, 89, 0.08);
+}
+
+.side-link-val {
+  color: var(--text-dim);
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+}
+
+.side-chips {
+  margin-bottom: 14px;
+}
+
+.mini-sketch-box {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 12px;
+  border-radius: var(--radius-sm);
+  border: 1px solid rgba(223, 192, 89, 0.2);
+  background: rgba(14, 19, 15, 0.55);
+}
+
+.mini-sketch-box #mini-sigil {
+  width: 60px;
+  height: 60px;
+}
+
+.cats-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.cats-head .card-label {
+  margin-bottom: 0;
+}
+
+.cats-hint {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  color: var(--text-dim);
+}
+
+.side-cats {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.side-cats .cat-photo-wrap {
+  aspect-ratio: 4 / 3;
+}
+
+@media (max-width: 900px) {
+  .page-layout {
+    grid-template-columns: 1fr;
+    padding-top: 22px;
+  }
+
+  .resume-card {
+    padding: 24px 20px;
+  }
+}
+
 /* Footer */
 .site-footer {
   padding: 32px 0 42px;

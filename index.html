@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=10" />
+  <link rel="stylesheet" href="styles.css?v=11" />
 </head>
 <body>
   <div class="psylo-bg" aria-hidden="true"></div>
@@ -17,7 +17,7 @@
 
   <header class="site-header" id="top">
     <div class="container header-inner">
-      <a class="brand" href="#top" aria-label="Sydney Trull home">
+      <a class="brand" href="index.html" aria-label="Sydney Trull home">
         <svg class="brand-sigil" viewBox="0 0 36 36" fill="none" aria-hidden="true">
           <path d="M9 19 C9 10, 27 10, 27 19 Q18 22 9 19 Z" stroke="currentColor" stroke-width="1.3" fill="rgba(223,192,89,0.14)" />
           <path d="M18 20 C18 26, 15 29, 13 32" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" />
@@ -30,219 +30,137 @@
       </a>
 
       <nav class="site-nav" id="site-nav" aria-label="Primary">
-        <a href="#resume">Resume</a>
-        <a href="#side">Personal</a>
+        <a href="index.html" class="is-active" aria-current="page">Resume</a>
+        <a href="personal.html">Personal</a>
         <a href="resume.html" class="nav-cta">Print PDF</a>
       </nav>
     </div>
   </header>
 
-  <main class="container page-layout">
-    <!-- Left main column: concise resume -->
-    <div class="main-col" id="resume">
-      <section class="card resume-card reveal is-visible">
-        <div class="resume-top">
-          <div>
-            <h1 class="hero-title">Sydney Trull</h1>
-            <p class="role-subtitle">Cybersecurity analyst / security operations</p>
-            <p class="contact-inline">
-              Carlinville, IL &middot;
-              <a class="inline-link" href="mailto:strull138@gmail.com">strull138@gmail.com</a> &middot;
-              <a class="inline-link" href="https://www.linkedin.com/in/strull/" target="_blank" rel="noopener noreferrer">linkedin.com/in/strull</a>
-            </p>
-          </div>
-          <a class="btn btn-primary btn-sm" href="resume.html">Print / save PDF</a>
-        </div>
-
-        <div class="resume-block">
-          <h2 class="resume-heading">Summary</h2>
-          <p class="resume-text">
-            Security+ certified cybersecurity analyst with 4+ years of full-time experience in enterprise security operations, following nearly three years in threat intelligence internships. Experienced in alert triage, incident investigations, cloud and identity security, SIEM detection development, and workflow automation. Skilled at communicating with users and documenting findings to support timely response.
+  <main class="container single-page">
+    <section class="card resume-card reveal is-visible">
+      <div class="resume-top">
+        <div>
+          <h1 class="hero-title">Sydney Trull</h1>
+          <p class="role-subtitle">Cybersecurity analyst / security operations</p>
+          <p class="contact-inline">
+            Carlinville, IL &middot;
+            <a class="inline-link" href="mailto:strull138@gmail.com">strull138@gmail.com</a> &middot;
+            <a class="inline-link" href="https://www.linkedin.com/in/strull/" target="_blank" rel="noopener noreferrer">linkedin.com/in/strull</a> &middot;
+            <a class="inline-link" href="https://github.com/sillygoose138" target="_blank" rel="noopener noreferrer">github.com/sillygoose138</a>
           </p>
         </div>
-
-        <div class="resume-block">
-          <h2 class="resume-heading">Experience</h2>
-
-          <div class="job">
-            <div class="job-head">
-              <div>
-                <h3>Associate Security Analyst</h3>
-                <p class="job-company">Tyler Technologies</p>
-              </div>
-              <span class="timeline-date">Apr 2022 &ndash; Dec 2026</span>
-            </div>
-            <ul class="clean-list">
-              <li>Investigated daily AWS GuardDuty findings, managed security tickets, and contacted users to validate suspicious activity and determine next steps.</li>
-              <li>Analyzed endpoint activity, process trees, and malware detections using CrowdStrike Falcon; performed host containment and escalated incidents as appropriate.</li>
-              <li>Queried security logs using CQL in Falcon Next-Gen SIEM; developed and tuned detection rules and documented analysis and recommendations.</li>
-              <li>Investigated suspicious sign-ins, account compromise, MFA events, and lockouts using Microsoft Entra ID and Okta.</li>
-              <li>Investigated reported phishing emails using Proofpoint and Microsoft Defender for Office 365, with ANY.RUN and VirusTotal for threat analysis.</li>
-              <li>Reviewed suspicious IP addresses, DNS, VPN activity, and firewall logs using Palo Alto and Cisco tools; documented findings in Jira and ServiceNow.</li>
-            </ul>
-          </div>
-
-          <div class="job">
-            <div class="job-head">
-              <div>
-                <h3>Security Intern</h3>
-                <p class="job-company">Tyler Technologies</p>
-              </div>
-              <span class="timeline-date">Apr 2021 &ndash; Apr 2022</span>
-            </div>
-            <ul class="clean-list">
-              <li>Continued supporting the Cyber Threat Intelligence (CTI) team following the acquisition of NIC; transitioned into a full-time security analyst role.</li>
-            </ul>
-          </div>
-
-          <div class="job">
-            <div class="job-head">
-              <div>
-                <h3>Security Intern</h3>
-                <p class="job-company">NIC Inc.</p>
-              </div>
-              <span class="timeline-date">Jun 2019 &ndash; Apr 2021</span>
-            </div>
-            <ul class="clean-list">
-              <li>Contributed to a daily company-wide intelligence brief, researching security news and advisories and summarizing emerging threats, vulnerabilities, and incidents.</li>
-            </ul>
-          </div>
+        <div class="resume-actions">
+          <a class="btn btn-primary btn-sm" href="resume.html">Print / save PDF</a>
+          <a class="btn btn-secondary btn-sm" href="personal.html">Personal page &rarr;</a>
         </div>
+      </div>
 
-        <div class="resume-block">
-          <h2 class="resume-heading">Technical skills &amp; automation</h2>
+      <div class="resume-block">
+        <h2 class="resume-heading">Summary</h2>
+        <p class="resume-text">
+          Security+ certified cybersecurity analyst with 4+ years of full-time experience in enterprise security operations, following nearly three years in threat intelligence internships. Experienced in alert triage, incident investigations, cloud and identity security, SIEM detection development, and workflow automation. Skilled at communicating with users and documenting findings to support timely response.
+        </p>
+      </div>
 
-          <div class="skill-row">
-            <p class="skill-row-title">Automation &amp; querying</p>
-            <p class="resume-text">Python, Java, Perl, Bash, CQL; academic SQL. Developed Python and Java programs to simplify workflows; worked with Perl automated jobs and JSON parsing to integrate Recorded Future threat intelligence.</p>
-          </div>
+      <div class="resume-block">
+        <h2 class="resume-heading">Experience</h2>
 
-          <div class="skill-row">
-            <p class="skill-row-title">Security &amp; collaboration</p>
-            <div class="chip-group">
-              <span class="chip">CrowdStrike Falcon</span>
-              <span class="chip">Falcon Next-Gen SIEM</span>
-              <span class="chip">AWS GuardDuty</span>
-              <span class="chip">Entra ID</span>
-              <span class="chip">Okta</span>
-              <span class="chip">Proofpoint</span>
-              <span class="chip">Defender for Office 365</span>
-              <span class="chip">Palo Alto</span>
-              <span class="chip">Cisco</span>
-              <span class="chip">ANY.RUN</span>
-              <span class="chip">VirusTotal</span>
-              <span class="chip">Recorded Future</span>
-              <span class="chip">Jira</span>
-              <span class="chip">ServiceNow</span>
-              <span class="chip">Confluence</span>
-              <span class="chip">SharePoint</span>
-            </div>
-          </div>
-        </div>
-
-        <div class="resume-block">
-          <h2 class="resume-heading">Education &amp; certification</h2>
-
-          <div class="edu-row">
+        <div class="job">
+          <div class="job-head">
             <div>
-              <strong>University of Central Missouri &middot; B.S.</strong>
-              <p class="resume-muted">Cyber/Computer Forensics and Counterterrorism</p>
+              <h3>Associate Security Analyst</h3>
+              <p class="job-company">Tyler Technologies</p>
             </div>
-            <span class="timeline-date">Apr 2023</span>
+            <span class="timeline-date">Apr 2022 &ndash; Dec 2026</span>
           </div>
+          <ul class="clean-list">
+            <li>Investigated daily AWS GuardDuty findings, managed security tickets, and contacted users to validate suspicious activity and determine next steps.</li>
+            <li>Analyzed endpoint activity, process trees, and malware detections using CrowdStrike Falcon; performed host containment and escalated incidents as appropriate.</li>
+            <li>Queried security logs using CQL in Falcon Next-Gen SIEM; developed and tuned detection rules and documented analysis and recommendations.</li>
+            <li>Investigated suspicious sign-ins, account compromise, MFA events, and lockouts using Microsoft Entra ID and Okta.</li>
+            <li>Investigated reported phishing emails using Proofpoint and Microsoft Defender for Office 365, with ANY.RUN and VirusTotal for threat analysis.</li>
+            <li>Reviewed suspicious IP addresses, DNS, VPN activity, and firewall logs using Palo Alto and Cisco tools; documented findings in Jira and ServiceNow.</li>
+          </ul>
+        </div>
 
-          <div class="edu-row">
+        <div class="job">
+          <div class="job-head">
             <div>
-              <strong>CompTIA Security+ (active)</strong>
+              <h3>Security Intern</h3>
+              <p class="job-company">Tyler Technologies</p>
             </div>
-            <span class="timeline-date">Feb 2026 &ndash; Feb 2029</span>
+            <span class="timeline-date">Apr 2021 &ndash; Apr 2022</span>
+          </div>
+          <ul class="clean-list">
+            <li>Continued supporting the Cyber Threat Intelligence (CTI) team following the acquisition of NIC; transitioned into a full-time security analyst role.</li>
+          </ul>
+        </div>
+
+        <div class="job">
+          <div class="job-head">
+            <div>
+              <h3>Security Intern</h3>
+              <p class="job-company">NIC Inc.</p>
+            </div>
+            <span class="timeline-date">Jun 2019 &ndash; Apr 2021</span>
+          </div>
+          <ul class="clean-list">
+            <li>Contributed to a daily company-wide intelligence brief, researching security news and advisories and summarizing emerging threats, vulnerabilities, and incidents.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="resume-block">
+        <h2 class="resume-heading">Technical skills &amp; automation</h2>
+
+        <div class="skill-row">
+          <p class="skill-row-title">Automation &amp; querying</p>
+          <p class="resume-text">Python, Java, Perl, Bash, CQL; academic SQL. Developed Python and Java programs to simplify workflows; worked with Perl automated jobs and JSON parsing to integrate Recorded Future threat intelligence.</p>
+        </div>
+
+        <div class="skill-row">
+          <p class="skill-row-title">Security &amp; collaboration</p>
+          <div class="chip-group">
+            <span class="chip">CrowdStrike Falcon</span>
+            <span class="chip">Falcon Next-Gen SIEM</span>
+            <span class="chip">AWS GuardDuty</span>
+            <span class="chip">Entra ID</span>
+            <span class="chip">Okta</span>
+            <span class="chip">Proofpoint</span>
+            <span class="chip">Defender for Office 365</span>
+            <span class="chip">Palo Alto</span>
+            <span class="chip">Cisco</span>
+            <span class="chip">ANY.RUN</span>
+            <span class="chip">VirusTotal</span>
+            <span class="chip">Recorded Future</span>
+            <span class="chip">Jira</span>
+            <span class="chip">ServiceNow</span>
+            <span class="chip">Confluence</span>
+            <span class="chip">SharePoint</span>
           </div>
         </div>
-      </section>
-    </div>
+      </div>
 
-    <!-- Right sidebar: personal info, links & cats -->
-    <aside class="side-col" id="side" aria-label="Personal info and links">
-      <section class="card side-card reveal is-visible">
-        <span class="card-label">Links</span>
-        <div class="side-links">
-          <a class="side-link" href="mailto:strull138@gmail.com">
-            <span>Email</span>
-            <span class="side-link-val">strull138@gmail.com</span>
-          </a>
-          <a class="side-link" href="https://www.linkedin.com/in/strull/" target="_blank" rel="noopener noreferrer">
-            <span>LinkedIn</span>
-            <span class="side-link-val">in/strull</span>
-          </a>
-          <a class="side-link" href="https://github.com/sillygoose138" target="_blank" rel="noopener noreferrer">
-            <span>GitHub</span>
-            <span class="side-link-val">sillygoose138</span>
-          </a>
-          <a class="side-link" href="resume.html">
-            <span>Print resume</span>
-            <span class="side-link-val">Save as PDF</span>
-          </a>
-        </div>
-      </section>
+      <div class="resume-block">
+        <h2 class="resume-heading">Education &amp; certification</h2>
 
-      <section class="card side-card reveal is-visible">
-        <span class="card-label">Hobbies &amp; favorites</span>
-        <div class="chip-group side-chips">
-          <span class="chip">Video games</span>
-          <span class="chip">Art</span>
-          <span class="chip">Red pandas</span>
-          <span class="chip">Snakes</span>
-          <span class="chip">Three cats</span>
+        <div class="edu-row">
+          <div>
+            <strong>University of Central Missouri &middot; B.S.</strong>
+            <p class="resume-muted">Cyber/Computer Forensics and Counterterrorism</p>
+          </div>
+          <span class="timeline-date">Apr 2023</span>
         </div>
-        <div class="mini-sketch-box">
-          <svg id="mini-sigil" viewBox="0 0 120 120" fill="none" aria-label="Small sketch"></svg>
-          <button class="sigil-cycle-btn" id="sigil-cycle-btn" type="button">
-            Sketch: <span id="sigil-motif-name">Spore stem</span>
-          </button>
-        </div>
-      </section>
 
-      <section class="card side-card reveal is-visible">
-        <div class="cats-head">
-          <span class="card-label">My cats</span>
-          <span class="cats-hint">Click to cycle photos</span>
+        <div class="edu-row">
+          <div>
+            <strong>CompTIA Security+ (active)</strong>
+          </div>
+          <span class="timeline-date">Feb 2026 &ndash; Feb 2029</span>
         </div>
-        <div class="side-cats">
-          <button class="cat-card" type="button" data-cat="sammy" aria-label="Show next photo of Sammy">
-            <div class="cat-photo-wrap">
-              <img class="cat-photo" src="assets/cats/sammy-1.jpg" alt="Sammy, orange fluffy cat" loading="lazy" />
-              <span class="cat-counter" aria-hidden="true">1 / 5</span>
-            </div>
-            <div class="cat-meta">
-              <strong>Sammy</strong>
-              <span class="shelf-tag">Orange</span>
-            </div>
-          </button>
-
-          <button class="cat-card" type="button" data-cat="beans" aria-label="Show next photo of Beans">
-            <div class="cat-photo-wrap">
-              <img class="cat-photo" src="assets/cats/beans-1.jpg" alt="Beans, black cat wearing a pink collar" loading="lazy" />
-              <span class="cat-counter" aria-hidden="true">1 / 2</span>
-            </div>
-            <div class="cat-meta">
-              <strong>Beans</strong>
-              <span class="shelf-tag">Black</span>
-            </div>
-          </button>
-
-          <button class="cat-card" type="button" data-cat="ponyo" aria-label="Show next photo of Ponyo">
-            <div class="cat-photo-wrap">
-              <img class="cat-photo" src="assets/cats/ponyo-1.jpg" alt="Ponyo, black and white cat in golden sunlight" loading="lazy" />
-              <span class="cat-counter" aria-hidden="true">1 / 5</span>
-            </div>
-            <div class="cat-meta">
-              <strong>Ponyo</strong>
-              <span class="shelf-tag">Black &amp; white</span>
-            </div>
-          </button>
-        </div>
-      </section>
-    </aside>
+      </div>
+    </section>
   </main>
 
   <footer class="site-footer">
@@ -254,6 +172,6 @@
     </div>
   </footer>
 
-  <script src="script.js?v=9"></script>
+  <script src="script.js?v=11"></script>
 </body>
 </html>

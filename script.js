@@ -57,6 +57,25 @@
     });
   }
 
+  // Subtle 3D tilt + soft golden sheen on the resume card
+  const resumeCard = document.querySelector(".resume-card");
+  if (resumeCard) {
+    resumeCard.addEventListener("mousemove", (event) => {
+      if (!motionEnabled) return;
+      const rect = resumeCard.getBoundingClientRect();
+      const px = (event.clientX - rect.left) / rect.width;
+      const py = (event.clientY - rect.top) / rect.height;
+      const rx = (0.5 - py) * 4.4;
+      const ry = (px - 0.5) * 4.4;
+      resumeCard.style.setProperty("--mx", `${(px * 100).toFixed(1)}%`);
+      resumeCard.style.setProperty("--my", `${(py * 100).toFixed(1)}%`);
+      resumeCard.style.transform = `rotateX(${rx.toFixed(2)}deg) rotateY(${ry.toFixed(2)}deg)`;
+    });
+    resumeCard.addEventListener("mouseleave", () => {
+      resumeCard.style.transform = "rotateX(0deg) rotateY(0deg)";
+    });
+  }
+
   // Filter interests
   const filterButtons = document.querySelectorAll(".filter-btn");
   const interestCards = document.querySelectorAll(".interest-card");

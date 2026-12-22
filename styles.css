@@ -160,7 +160,8 @@ header, main, footer {
   transition: color 0.2s ease;
 }
 
-.site-nav a:hover {
+.site-nav a:hover,
+.site-nav a.is-active {
   color: var(--yellow-bright);
 }
 
@@ -1289,6 +1290,51 @@ header, main, footer {
   .resume-card {
     padding: 24px 20px;
   }
+}
+
+/* Single-page resume & personal page wrappers */
+.single-page {
+  max-width: 880px;
+  padding-top: 34px;
+  padding-bottom: 48px;
+}
+
+.resume-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.personal-page {
+  padding-top: 34px;
+  padding-bottom: 48px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.personal-head {
+  max-width: 680px;
+}
+
+.personal-title {
+  margin: 0;
+  font-size: clamp(1.9rem, 3.8vw, 2.5rem);
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+}
+
+.personal-links {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+  padding: 22px 24px;
+}
+
+.personal-links-head .card-label {
+  margin-bottom: 4px;
 }
 
 /* Footer */

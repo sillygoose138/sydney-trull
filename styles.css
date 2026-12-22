@@ -421,6 +421,34 @@ header, main, footer {
   gap: 18px;
 }
 
+.training-note {
+  margin-top: 18px;
+  padding: 18px 22px;
+}
+
+.training-note .card-label {
+  margin-bottom: 6px;
+}
+
+.training-note p {
+  margin: 0;
+  color: var(--text-muted);
+  font-size: 0.94rem;
+}
+
+.contrib-card {
+  margin-top: 22px;
+}
+
+.contrib-head {
+  margin-bottom: 12px;
+}
+
+.contrib-head h3 {
+  margin: 0;
+  font-size: 1.15rem;
+}
+
 /* Timeline */
 .timeline {
   position: relative;
@@ -508,6 +536,10 @@ header, main, footer {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 18px;
+}
+
+.skill-card-wide {
+  grid-column: 1 / -1;
 }
 
 .skill-card-head {
@@ -721,6 +753,25 @@ header, main, footer {
   border-radius: var(--radius-sm);
   border: 1px dashed rgba(232, 197, 71, 0.32);
   background: rgba(11, 16, 13, 0.55);
+  text-decoration: none;
+  transition: border-color 0.2s ease, background 0.2s ease, transform 0.2s ease;
+}
+
+.contact-link {
+  border-style: solid;
+  border-color: rgba(232, 197, 71, 0.36);
+}
+
+.contact-link:hover {
+  border-color: var(--yellow);
+  background: rgba(232, 197, 71, 0.08);
+  transform: translateY(-1px);
+}
+
+.contact-value {
+  font-size: 0.94rem;
+  color: var(--text);
+  font-weight: 500;
 }
 
 .contact-slot .card-label {

@@ -289,7 +289,7 @@ header, main, footer {
 
 .organic-frame {
   width: 100%;
-  max-width: 380px;
+  max-width: 280px;
   transition: transform 0.28s ease-out;
   will-change: transform;
   animation: organicFloat 8.5s ease-in-out infinite;
@@ -298,8 +298,8 @@ header, main, footer {
 .hero-psylo-img {
   display: block;
   width: 100%;
-  max-width: 380px;
-  max-height: 540px;
+  max-width: 280px;
+  max-height: 400px;
   object-fit: contain;
   height: auto;
   margin: 0 auto;

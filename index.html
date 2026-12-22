@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sydney Trull — Cybersecurity Analyst &amp; Portfolio</title>
+  <meta name="description" content="Portfolio of Sydney Trull: cybersecurity analyst focused on SOC operations, SIEM detection tuning, technical documentation, and nature-inspired design." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <canvas id="spore-canvas" aria-hidden="true"></canvas>
+  <div class="topo-backdrop" aria-hidden="true"></div>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Sydney Trull home">
+        <svg class="brand-sigil" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+          <circle cx="18" cy="18" r="15" stroke="currentColor" stroke-width="1.2" opacity="0.65" />
+          <polygon points="18,6 28,24 8,24" stroke="currentColor" stroke-width="1.2" fill="none" />
+          <line x1="18" y1="3" x2="18" y2="33" stroke="currentColor" stroke-width="1" opacity="0.6" />
+          <circle cx="18" cy="18" r="2.4" fill="currentColor" />
+        </svg>
+        <span class="brand-name">Sydney Trull</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="site-nav">
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#interests">Hobbies</a>
+        <a href="#links" class="nav-cta">Links</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Greater St. Louis / Carlinville, IL</span>
+          </div>
+
+          <h1 class="hero-title">Sydney Trull</h1>
+          <p class="hero-tagline">Cybersecurity analyst, curious mind, drawn to the woods.</p>
+
+          <p class="hero-lead">
+            I investigate security tickets, analyze why SIEM detection rules fire, and turn messy findings into clear documentation and handoffs. Outside the terminal, I gravitate toward psylosigilism, quiet forests, and cottagecore details.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#experience">View Experience</a>
+            <a class="btn btn-secondary" href="#interests">Explore Interests</a>
+          </div>
+        </div>
+
+        <div class="hero-art reveal" id="hero-sigil-wrap">
+          <svg class="hero-sigil" id="hero-sigil" viewBox="0 0 360 360" fill="none" role="img" aria-label="Geometric botanical sigil emblem representing cybersecurity and nature">
+            <defs>
+              <radialGradient id="sigilGlow" cx="50%" cy="50%" r="50%">
+                <stop offset="0%" stop-color="#f0cf5e" stop-opacity="0.22" />
+                <stop offset="55%" stop-color="#8ea48d" stop-opacity="0.06" />
+                <stop offset="100%" stop-color="#0b100d" stop-opacity="0" />
+              </radialGradient>
+            </defs>
+
+            <circle cx="180" cy="180" r="158" fill="url(#sigilGlow)" />
+
+            <!-- Outer slow-rotating compass & sigil ring -->
+            <g class="sigil-spin-slow">
+              <circle cx="180" cy="180" r="142" stroke="#e8c547" stroke-width="0.9" stroke-dasharray="3 7" opacity="0.55" />
+              <circle cx="180" cy="180" r="126" stroke="#8ea48d" stroke-width="0.9" opacity="0.4" />
+              <!-- Cardinal ticks -->
+              <line x1="180" y1="26" x2="180" y2="44" stroke="#e8c547" stroke-width="1.2" opacity="0.8" />
+              <line x1="180" y1="316" x2="180" y2="334" stroke="#e8c547" stroke-width="1.2" opacity="0.8" />
+              <line x1="26" y1="180" x2="44" y2="180" stroke="#e8c547" stroke-width="1.2" opacity="0.8" />
+              <line x1="316" y1="180" x2="334" y2="180" stroke="#e8c547" stroke-width="1.2" opacity="0.8" />
+              <!-- Diagonal sigil stars -->
+              <circle cx="80" cy="80" r="2.2" fill="#e8c547" opacity="0.7" />
+              <circle cx="280" cy="80" r="2.2" fill="#e8c547" opacity="0.7" />
+              <circle cx="80" cy="280" r="2.2" fill="#e8c547" opacity="0.7" />
+              <circle cx="280" cy="280" r="2.2" fill="#e8c547" opacity="0.7" />
+            </g>
+
+            <!-- Inner counter-rotating mycelium geometry -->
+            <g class="sigil-spin-reverse">
+              <polygon points="180,68 277,124 277,236 180,292 83,236 83,124" stroke="#8ea48d" stroke-width="1" opacity="0.5" fill="none" />
+              <polygon points="180,82 265,229 95,229" stroke="#e8c547" stroke-width="0.9" opacity="0.38" fill="none" />
+              <polygon points="180,278 95,131 265,131" stroke="#e8c547" stroke-width="0.9" opacity="0.38" fill="none" />
+            </g>
+
+            <!-- Static core: shield + botanical stem + crescent -->
+            <g class="sigil-core">
+              <!-- Crescent arc -->
+              <path d="M122 146 A66 66 0 1 0 238 146 A54 54 0 1 1 122 146 Z" stroke="#e8c547" stroke-width="1.25" fill="rgba(232,197,71,0.05)" />
+              <!-- Fine-line mushroom / canopy silhouette -->
+              <path d="M142 182 C142 144, 218 144, 218 182 Z" stroke="#e8c547" stroke-width="1.35" fill="rgba(16,24,19,0.72)" />
+              <line x1="156" y1="182" x2="180" y2="191" stroke="#e8c547" stroke-width="0.9" opacity="0.65" />
+              <line x1="204" y1="182" x2="180" y2="191" stroke="#e8c547" stroke-width="0.9" opacity="0.65" />
+              <line x1="180" y1="156" x2="180" y2="256" stroke="#e8c547" stroke-width="1.3" />
+              <!-- Delicate leaves / fern fronds along stem -->
+              <path d="M180 218 Q161 212 154 202 Q169 205 180 218 Z" stroke="#8ea48d" stroke-width="1" fill="rgba(142,164,141,0.16)" />
+              <path d="M180 218 Q199 212 206 202 Q191 205 180 218 Z" stroke="#8ea48d" stroke-width="1" fill="rgba(142,164,141,0.16)" />
+              <path d="M180 238 Q166 234 160 227 Q172 229 180 238 Z" stroke="#8ea48d" stroke-width="1" fill="rgba(142,164,141,0.16)" />
+              <path d="M180 238 Q194 234 200 227 Q188 229 180 238 Z" stroke="#8ea48d" stroke-width="1" fill="rgba(142,164,141,0.16)" />
+              <!-- Central geometric eye / node -->
+              <path d="M161 168 Q180 156 199 168 Q180 180 161 168 Z" stroke="#e8c547" stroke-width="1.1" fill="none" />
+              <circle class="node-pulse" cx="180" cy="168" r="3.6" fill="#f0cf5e" />
+              <!-- Root network nodes -->
+              <line x1="180" y1="256" x2="152" y2="274" stroke="#8ea48d" stroke-width="0.9" opacity="0.7" />
+              <line x1="180" y1="256" x2="208" y2="274" stroke="#8ea48d" stroke-width="0.9" opacity="0.7" />
+              <circle class="node-pulse delay-1" cx="152" cy="274" r="2.6" fill="#8ea48d" />
+              <circle class="node-pulse delay-2" cx="208" cy="274" r="2.6" fill="#8ea48d" />
+              <circle class="node-pulse delay-1" cx="180" cy="108" r="2.8" fill="#e8c547" />
+            </g>
+          </svg>
+          <p class="sigil-caption">01 / Signal &amp; Canopy</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about-strip" id="about">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-eyebrow">Field Notes</span>
+          <h2>At a glance</h2>
+        </div>
+
+        <div class="glance-grid">
+          <article class="card reveal">
+            <span class="card-label">Target Roles</span>
+            <p class="card-value">SOC, security analyst, GRC-adjacent, and technical support roles.</p>
+          </article>
+          <article class="card reveal">
+            <span class="card-label">Certification</span>
+            <p class="card-value">CompTIA Security+</p>
+            <p class="card-meta">February 2026 &ndash; February 2029</p>
+          </article>
+          <article class="card reveal">
+            <span class="card-label">Education</span>
+            <p class="card-value">B.S. in Cyber/Computer Forensics and Counterterrorism</p>
+            <p class="card-meta">University of Central Missouri &middot; 2019 &ndash; 2023</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-eyebrow">Career Log</span>
+          <h2>Experience</h2>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-card card">
+              <div class="timeline-top">
+                <div>
+                  <h3>Associate Security Analyst</h3>
+                  <p class="timeline-company">Tyler Technologies</p>
+                </div>
+                <span class="timeline-date">April 2022 &ndash; November 2026</span>
+              </div>
+              <ul class="clean-list">
+                <li>Investigated security tickets and tracked findings through resolution.</li>
+                <li>Contacted end users to gather context and explain clear next steps.</li>
+                <li>Investigated why SIEM detection rules triggered and documented tuning recommendations.</li>
+                <li>Escalated issues with clear handoff context for downstream teams.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-card card">
+              <div class="timeline-top">
+                <div>
+                  <h3>Security Intern</h3>
+                  <p class="timeline-company">Tyler Technologies</p>
+                </div>
+                <span class="timeline-date">April 2021 &ndash; April 2022</span>
+              </div>
+              <ul class="clean-list">
+                <li>Continued on the Cyber Threat Intelligence (CTI) team after Tyler acquired NIC.</li>
+                <li>Published the daily company-wide intelligence brief.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-card card">
+              <div class="timeline-top">
+                <div>
+                  <h3>Security Intern</h3>
+                  <p class="timeline-company">NIC Inc.</p>
+                </div>
+                <span class="timeline-date">June 2019 &ndash; April 2021</span>
+              </div>
+              <ul class="clean-list">
+                <li>Helped the Cyber Threat Intelligence (CTI) team publish a daily company-wide intelligence brief.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-eyebrow">Toolkit</span>
+          <h2>Core Skills</h2>
+        </div>
+
+        <div class="skills-grid">
+          <article class="card skill-card reveal">
+            <div class="skill-card-head">
+              <span class="card-label">01</span>
+              <h3>Security Operations &amp; Analysis</h3>
+            </div>
+            <div class="chip-group">
+              <span class="chip">SOC workflows</span>
+              <span class="chip">Security ticket investigation</span>
+              <span class="chip">SIEM detection rule analysis</span>
+              <span class="chip">Tuning recommendations</span>
+              <span class="chip">Incident escalation</span>
+              <span class="chip">Threat intelligence briefs</span>
+            </div>
+          </article>
+
+          <article class="card skill-card reveal">
+            <div class="skill-card-head">
+              <span class="card-label">02</span>
+              <h3>Documentation &amp; Communication</h3>
+            </div>
+            <div class="chip-group">
+              <span class="chip">Technical documentation</span>
+              <span class="chip">End-user communication</span>
+              <span class="chip">Context gathering</span>
+              <span class="chip">Clear handoff notes</span>
+              <span class="chip">Plain-language reporting</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="interests">
+      <div class="container">
+        <div class="section-head section-head-row reveal">
+          <div>
+            <span class="section-eyebrow">Beyond the Resume</span>
+            <h2>Hobbies, Interests &amp; Projects</h2>
+          </div>
+
+          <div class="filter-bar" role="tablist" aria-label="Filter hobbies and interests">
+            <button class="filter-btn is-active" type="button" data-filter="all" role="tab" aria-selected="true">All</button>
+            <button class="filter-btn" type="button" data-filter="nature" role="tab" aria-selected="false">Nature &amp; Art</button>
+            <button class="filter-btn" type="button" data-filter="tech" role="tab" aria-selected="false">Tech &amp; Security</button>
+            <button class="filter-btn" type="button" data-filter="personal" role="tab" aria-selected="false">Open Slots</button>
+          </div>
+        </div>
+
+        <div class="interests-grid" id="interests-grid">
+          <article class="card interest-card reveal" data-category="nature">
+            <div class="interest-visual sigil-switcher-wrap">
+              <svg id="mini-sigil" viewBox="0 0 120 120" fill="none" aria-label="Interactive sigil sketch">
+                <!-- Populated by script.js -->
+              </svg>
+              <button class="sigil-cycle-btn" id="sigil-cycle-btn" type="button">
+                Motif: <span id="sigil-motif-name">Canopy</span>
+              </button>
+            </div>
+            <span class="card-label">Nature &amp; Art</span>
+            <h3>Psylosigilism &amp; Symbolic Art</h3>
+            <p>I am drawn to fine-line geometric sigils, organic symmetry, and visual patterns that feel part botanical sketch, part diagram. Click the motif button above to cycle through a few minimal sketches.</p>
+          </article>
+
+          <article class="card interest-card reveal" data-category="nature">
+            <div class="interest-icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48" fill="none">
+                <path d="M24 8 L34 24 H14 Z" stroke="#e8c547" stroke-width="1.4" fill="rgba(232,197,71,0.08)" />
+                <path d="M24 18 L37 35 H11 Z" stroke="#8ea48d" stroke-width="1.4" fill="rgba(142,164,141,0.1)" />
+                <line x1="24" y1="35" x2="24" y2="42" stroke="#e8c547" stroke-width="1.4" />
+              </svg>
+            </div>
+            <span class="card-label">Nature &amp; Art</span>
+            <h3>Forests &amp; Cottagecore</h3>
+            <p>Quiet woodland tones, moss, warm lamplight, and handmade textures balance out days spent looking at alerts and logs. That mix of forest calm and yellow accents shapes the palette of this site.</p>
+          </article>
+
+          <article class="card interest-card reveal" data-category="tech">
+            <div class="interest-icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48" fill="none">
+                <path d="M24 7 L38 13 V24 C38 33 32 38 24 41 C16 38 10 33 10 24 V13 Z" stroke="#e8c547" stroke-width="1.4" fill="rgba(232,197,71,0.06)" />
+                <circle cx="24" cy="23" r="5" stroke="#8ea48d" stroke-width="1.3" />
+                <circle cx="24" cy="23" r="1.8" fill="#e8c547" />
+              </svg>
+            </div>
+            <span class="card-label">Tech &amp; Security</span>
+            <h3>Detection Logic &amp; Threat Intel</h3>
+            <p>I like tracing why an alert fired, spotting patterns across noisy signals, and writing briefings that help people act quickly without guessing.</p>
+          </article>
+
+          <article class="card interest-card interest-placeholder reveal" data-category="personal">
+            <div class="interest-icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48" fill="none">
+                <circle cx="24" cy="24" r="15" stroke="#8ea48d" stroke-width="1.2" stroke-dasharray="3 4" />
+                <line x1="24" y1="16" x2="24" y2="32" stroke="#e8c547" stroke-width="1.4" />
+                <line x1="16" y1="24" x2="32" y2="24" stroke="#e8c547" stroke-width="1.4" />
+              </svg>
+            </div>
+            <span class="card-label">Open Slot</span>
+            <h3>Add More Hobbies &amp; Extras</h3>
+            <p>This area is ready for whatever else you want to share: favorite games, crafts, books, music, lab projects, photos, or random collections.</p>
+          </article>
+        </div>
+
+        <div class="shelf-wrap reveal">
+          <div class="shelf-head">
+            <span class="card-label">Collection Shelf</span>
+            <p>Quick spots you can fill with anything else you think of later.</p>
+          </div>
+          <div class="shelf-grid">
+            <div class="shelf-item">
+              <span class="shelf-tag">Hobby Slot</span>
+              <strong>What you make or do offline</strong>
+            </div>
+            <div class="shelf-item">
+              <span class="shelf-tag">Project Slot</span>
+              <strong>Homelab, notes, or creative build</strong>
+            </div>
+            <div class="shelf-item">
+              <span class="shelf-tag">Favorites Slot</span>
+              <strong>Books, games, playlists, or inspirations</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="links">
+      <div class="container">
+        <div class="contact-card card reveal">
+          <div class="contact-copy">
+            <span class="section-eyebrow">Links &amp; Contact</span>
+            <h2>Find me &amp; say hello</h2>
+            <p>Want to talk about SOC, security analyst, GRC-adjacent, or technical support roles, or just swap ideas? Share your real links whenever you are ready and I will wire them right into these cards.</p>
+          </div>
+
+          <div class="contact-links">
+            <div class="contact-slot">
+              <span class="card-label">Email</span>
+              <span class="contact-placeholder">Add your email address</span>
+            </div>
+            <div class="contact-slot">
+              <span class="card-label">LinkedIn</span>
+              <span class="contact-placeholder">Add your LinkedIn URL</span>
+            </div>
+            <div class="contact-slot">
+              <span class="card-label">GitHub</span>
+              <span class="contact-placeholder">Add your GitHub URL</span>
+            </div>
+            <div class="contact-slot">
+              <span class="card-label">Social / Art / Other</span>
+              <span class="contact-placeholder">Add any other links you want here</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-meta">Sydney Trull &middot; Carlinville, IL</p>
+      <button class="motion-toggle" id="motion-toggle" type="button" aria-pressed="false">
+        Ambient motion: <span id="motion-state">On</span>
+      </button>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1435,6 +1435,28 @@ header, main, footer {
   font-weight: 600;
 }
 
+.game-tile-simple {
+  padding: 16px 18px;
+  display: flex;
+  align-items: center;
+}
+
+.game-tile-simple strong {
+  color: var(--text);
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.wrapped-highlights-three {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+@media (max-width: 720px) {
+  .wrapped-highlights-three {
+    grid-template-columns: 1fr;
+  }
+}
+
 .wrapped-top {
   display: flex;
   align-items: flex-start;

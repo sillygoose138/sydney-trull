@@ -150,6 +150,47 @@
     });
   }
 
+  // Interactive cat gallery cards
+  const catGalleries = {
+    sammy: [
+      { src: "assets/cats/sammy-1.jpg", alt: "Sammy, orange fluffy cat relaxing with crossed paws" },
+      { src: "assets/cats/sammy-2.jpg", alt: "Sammy glowing in rainbow window light" },
+      { src: "assets/cats/sammy-3.jpg", alt: "Sammy sitting neatly with a fluffy tail wrap" },
+      { src: "assets/cats/sammy-4.jpg", alt: "Sammy curled up asleep by the window" },
+      { src: "assets/cats/sammy-5.jpg", alt: "Sammy close-up portrait" },
+    ],
+    beans: [
+      { src: "assets/cats/beans-1.jpg", alt: "Beans, black cat wearing a pink collar with a bell" },
+      { src: "assets/cats/beans-2.jpg", alt: "Beans squinting sleepily on a cozy blanket" },
+    ],
+    ponyo: [
+      { src: "assets/cats/ponyo-1.jpg", alt: "Ponyo, black and white cat in golden sunlight" },
+      { src: "assets/cats/ponyo-2.jpg", alt: "Ponyo napping in rainbow window light" },
+      { src: "assets/cats/ponyo-3.jpg", alt: "Ponyo wearing a silly light-blue Croc hat" },
+      { src: "assets/cats/ponyo-4.jpg", alt: "Ponyo side profile with rainbow light" },
+      { src: "assets/cats/ponyo-5.jpg", alt: "Ponyo looking up from the floor" },
+    ],
+  };
+
+  document.querySelectorAll(".cat-card").forEach((card) => {
+    const key = card.getAttribute("data-cat");
+    const photos = catGalleries[key];
+    if (!photos || !photos.length) return;
+    let idx = 0;
+    const img = card.querySelector(".cat-photo");
+    const counter = card.querySelector(".cat-counter");
+    card.addEventListener("click", () => {
+      idx = (idx + 1) % photos.length;
+      if (img) {
+        img.src = photos[idx].src;
+        img.alt = photos[idx].alt;
+      }
+      if (counter) {
+        counter.textContent = `${idx + 1} / ${photos.length}`;
+      }
+    });
+  });
+
   // Subtle floating firefly / golden spore canvas
   const canvas = document.getElementById("spore-canvas");
   const ctx = canvas ? canvas.getContext("2d") : null;

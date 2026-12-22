@@ -4,19 +4,19 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Sydney Trull — Resume (Web Copy)</title>
-  <meta name="description" content="Web-safe, print-ready resume for Sydney Trull, Cybersecurity Analyst." />
+  <meta name="description" content="Web-safe, print-ready one-page resume for Sydney Trull, Cybersecurity Analyst." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --bg: #0f1512;
+      --bg: #0e130f;
       --paper: #f7f5ee;
       --ink: #1b221e;
       --muted: #4b5750;
-      --accent: #9c7a10;
+      --accent: #8f6f0f;
       --rule: #d9d4c4;
-      --yellow: #e8c547;
+      --yellow: #dfc059;
     }
 
     * { box-sizing: border-box; }
@@ -26,13 +26,13 @@
       background: var(--bg);
       color: var(--ink);
       font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-      line-height: 1.5;
-      padding: 28px 16px 48px;
+      line-height: 1.46;
+      padding: 24px 16px 40px;
     }
 
     .toolbar {
       max-width: 820px;
-      margin: 0 auto 18px;
+      margin: 0 auto 14px;
       display: flex;
       align-items: center;
       justify-content: space-between;
@@ -45,15 +45,15 @@
       font-size: 0.9rem;
       font-weight: 500;
       text-decoration: none;
-      padding: 9px 16px;
+      padding: 8px 15px;
       border-radius: 9px;
       cursor: pointer;
     }
 
     .btn-back {
-      color: #ece8dc;
-      border: 1px solid rgba(142, 164, 141, 0.35);
-      background: rgba(18, 26, 21, 0.85);
+      color: #ede7d9;
+      border: 1px solid rgba(134, 150, 116, 0.35);
+      background: rgba(20, 26, 21, 0.85);
     }
 
     .btn-print {
@@ -64,10 +64,10 @@
 
     .privacy-note {
       max-width: 820px;
-      margin: 0 auto 14px;
+      margin: 0 auto 12px;
       font-family: "JetBrains Mono", monospace;
-      font-size: 0.76rem;
-      color: #a7b1a5;
+      font-size: 0.75rem;
+      color: #b2b5a7;
     }
 
     .sheet {
@@ -75,32 +75,32 @@
       margin: 0 auto;
       background: var(--paper);
       border-radius: 10px;
-      padding: 40px 44px;
+      padding: 36px 42px;
       box-shadow: 0 20px 60px rgba(0, 0, 0, 0.45);
     }
 
     header {
       border-bottom: 2px solid var(--ink);
-      padding-bottom: 14px;
-      margin-bottom: 20px;
+      padding-bottom: 12px;
+      margin-bottom: 16px;
     }
 
     h1 {
       margin: 0;
-      font-size: 2rem;
+      font-size: 1.9rem;
       letter-spacing: -0.02em;
     }
 
     .subtitle {
-      margin: 4px 0 6px;
+      margin: 3px 0 5px;
       font-weight: 600;
       color: var(--accent);
-      font-size: 0.98rem;
+      font-size: 0.94rem;
     }
 
     .contact {
       margin: 0;
-      font-size: 0.88rem;
+      font-size: 0.86rem;
       color: var(--muted);
     }
 
@@ -111,7 +111,7 @@
     }
 
     section {
-      margin-bottom: 18px;
+      margin-bottom: 15px;
     }
 
     section:last-child {
@@ -119,22 +119,22 @@
     }
 
     h2 {
-      margin: 0 0 8px;
-      font-size: 0.84rem;
+      margin: 0 0 7px;
+      font-size: 0.8rem;
       text-transform: uppercase;
       letter-spacing: 0.09em;
       color: var(--accent);
       border-bottom: 1px solid var(--rule);
-      padding-bottom: 4px;
+      padding-bottom: 3px;
     }
 
     p {
-      margin: 0 0 8px;
-      font-size: 0.92rem;
+      margin: 0 0 6px;
+      font-size: 0.89rem;
     }
 
     .role {
-      margin-bottom: 14px;
+      margin-bottom: 11px;
     }
 
     .role:last-child {
@@ -147,38 +147,33 @@
       align-items: baseline;
       gap: 12px;
       flex-wrap: wrap;
-      margin-bottom: 4px;
+      margin-bottom: 3px;
     }
 
     .role-title {
       font-weight: 700;
-      font-size: 0.96rem;
+      font-size: 0.93rem;
     }
 
     .role-date {
       font-family: "JetBrains Mono", monospace;
-      font-size: 0.78rem;
+      font-size: 0.76rem;
       color: var(--muted);
     }
 
     ul {
-      margin: 4px 0 0;
+      margin: 3px 0 0;
       padding-left: 18px;
-      font-size: 0.9rem;
+      font-size: 0.87rem;
     }
 
     li {
       margin-bottom: 3px;
     }
 
-    .skills-list p {
-      margin-bottom: 4px;
-      font-size: 0.9rem;
-    }
-
     @media (max-width: 640px) {
       .sheet {
-        padding: 24px 20px;
+        padding: 22px 18px;
       }
     }
 
@@ -202,15 +197,15 @@
 </head>
 <body>
   <div class="toolbar">
-    <a class="btn-back" href="index.html">&larr; Back to Portfolio</a>
-    <button class="btn-print" type="button" onclick="window.print()">Print / Save as PDF</button>
+    <a class="btn-back" href="index.html">&larr; Back to site</a>
+    <button class="btn-print" type="button" onclick="window.print()">Print / save as PDF</button>
   </div>
-  <p class="privacy-note">Web-safe copy: phone number omitted for privacy. Email or message on LinkedIn to connect.</p>
+  <p class="privacy-note">Web copy: phone number left off for privacy.</p>
 
   <main class="sheet">
     <header>
       <h1>Sydney Trull</h1>
-      <p class="subtitle">Cybersecurity Analyst | Security Operations | Detection &amp; Response</p>
+      <p class="subtitle">Cybersecurity Analyst / Security Operations</p>
       <p class="contact">
         Carlinville, IL &middot;
         <a href="mailto:strull138@gmail.com">strull138@gmail.com</a> &middot;
@@ -219,85 +214,66 @@
     </header>
 
     <section>
-      <h2>Professional Summary</h2>
-      <p>CompTIA Security+ certified cybersecurity analyst with over four years of full-time security operations experience and nearly three years of cyber threat intelligence internship experience. Skilled in investigating endpoint, identity, email, network, and cloud security alerts, tuning SIEM detections, communicating with users, and documenting actionable findings. Additional experience with scripting, threat intelligence integration, and workflow automation.</p>
+      <h2>Professional summary</h2>
+      <p>Security+ certified cybersecurity analyst with 4+ years of full-time experience in enterprise security operations, following nearly three years in threat intelligence internships. Experienced in alert triage, incident investigations, cloud and identity security, SIEM detection development, and workflow automation. Skilled at communicating with users and documenting findings to support timely response.</p>
     </section>
 
     <section>
-      <h2>Professional Experience</h2>
+      <h2>Professional experience</h2>
 
       <div class="role">
         <div class="role-head">
           <span class="role-title">Tyler Technologies | Associate Security Analyst</span>
-          <span class="role-date">April 2022 &ndash; December 2026</span>
+          <span class="role-date">Apr 2022 &ndash; Dec 2026</span>
         </div>
         <ul>
-          <li>Investigated enterprise security alerts and tickets across endpoint, identity, email, cloud, and network environments; assessed suspicious activity, documented findings, and escalated issues requiring further response.</li>
-          <li>Used CrowdStrike Falcon and Microsoft Defender for endpoint investigations, including process tree analysis and malware detections; performed host containment in CrowdStrike Falcon when appropriate.</li>
-          <li>Investigated AWS GuardDuty findings daily, managed related tickets, and contacted users to verify activity and distinguish legitimate behavior from potential threats.</li>
-          <li>Analyzed Microsoft Entra ID and Okta authentication events, suspicious sign-ins, compromised accounts, account lockouts, and MFA activity to assess identity-related security concerns.</li>
-          <li>Investigated reported phishing and malicious emails using Proofpoint and Microsoft Defender for Office 365; used ANY.RUN to examine suspicious content in a sandbox environment.</li>
-          <li>Reviewed suspicious IP addresses, DNS requests, VPN activity, network traffic, and Palo Alto and Cisco firewall logs to investigate potential threats.</li>
-          <li>Used CrowdStrike Falcon Next-Gen SIEM and CrowdStrike Query Language (CQL) to search logs, develop and tune detection rules, investigate rule triggers, and document tuning recommendations.</li>
-          <li>Communicated directly with users to clarify reported activity and explain next steps; tracked investigations in Jira and ServiceNow and documented findings for follow-up and escalation.</li>
+          <li>Investigated daily AWS GuardDuty findings, managed security tickets, and contacted users to validate suspicious activity and determine appropriate next steps.</li>
+          <li>Analyzed endpoint activity, process trees, and malware detections using CrowdStrike Falcon; performed host containment and escalated incidents as appropriate.</li>
+          <li>Queried security logs using CQL in Falcon Next-Gen SIEM; developed and tuned detection rules and documented analysis and recommendations.</li>
+          <li>Investigated suspicious sign-ins, account compromise, MFA events, and lockouts using Microsoft Entra ID and Okta.</li>
+          <li>Investigated reported phishing emails using Proofpoint and Microsoft Defender for Office 365, with ANY.RUN and VirusTotal for threat analysis.</li>
+          <li>Reviewed suspicious IP addresses, DNS, VPN activity, and firewall logs using Palo Alto and Cisco tools; documented findings in Jira and ServiceNow.</li>
         </ul>
       </div>
 
       <div class="role">
         <div class="role-head">
           <span class="role-title">Tyler Technologies | Security Intern</span>
-          <span class="role-date">April 2021 &ndash; April 2022</span>
+          <span class="role-date">Apr 2021 &ndash; Apr 2022</span>
         </div>
         <ul>
-          <li>Continued with the Cyber Threat Intelligence (CTI) team following Tyler Technologies&rsquo; acquisition of NIC, building on prior experience in threat research and intelligence reporting.</li>
+          <li>Continued supporting the Cyber Threat Intelligence (CTI) team following the acquisition of NIC; transitioned into a full-time security analyst role.</li>
         </ul>
       </div>
 
       <div class="role">
         <div class="role-head">
           <span class="role-title">NIC Inc. | Security Intern</span>
-          <span class="role-date">June 2019 &ndash; April 2021</span>
+          <span class="role-date">Jun 2019 &ndash; Apr 2021</span>
         </div>
         <ul>
-          <li>Helped publish a daily company-wide intelligence brief as part of the Cyber Threat Intelligence (CTI) team.</li>
-          <li>Monitored cybersecurity news and advisories to identify emerging threats, vulnerabilities, and security incidents relevant to the organization.</li>
-          <li>Summarized technical developments for a company-wide audience and collaborated with CTI teammates to select topics for publication.</li>
+          <li>Contributed to a daily company-wide intelligence brief, researching security news and advisories and summarizing emerging threats, vulnerabilities, and incidents.</li>
         </ul>
       </div>
     </section>
 
     <section>
-      <h2>Automation &amp; Technical Contributions</h2>
-      <ul>
-        <li>Wrote Python and Java programs to simplify repetitive tasks and improve daily workflows; also gained professional experience with Bash.</li>
-        <li>Worked with Perl-based automated jobs and JSON parsing to make Recorded Future threat intelligence data available for use in security workflows.</li>
-      </ul>
-    </section>
-
-    <section class="skills-list">
-      <h2>Technical Skills</h2>
-      <p><strong>Endpoint security:</strong> CrowdStrike Falcon, Microsoft Defender</p>
-      <p><strong>SIEM &amp; detection:</strong> CrowdStrike Falcon Next-Gen SIEM, CQL, log analysis, detection rule development and tuning</p>
-      <p><strong>Cloud &amp; identity:</strong> AWS GuardDuty, Microsoft Entra ID, Okta</p>
-      <p><strong>Email security &amp; threat intelligence:</strong> Proofpoint, Microsoft Defender for Office 365, ANY.RUN, VirusTotal, Recorded Future</p>
-      <p><strong>Network security:</strong> Palo Alto, Cisco, TCP/IP, DNS, VPN, and firewall log analysis</p>
-      <p><strong>Scripting &amp; automation:</strong> Python, Java, Perl, Bash, JSON; foundational PowerShell</p>
-      <p><strong>Ticketing &amp; documentation:</strong> Jira, ServiceNow, Confluence, SharePoint</p>
+      <h2>Technical skills &amp; automation</h2>
+      <p><strong>Automation &amp; querying:</strong> Python, Java, Perl, Bash, CQL; academic SQL. Developed Python and Java programs to simplify workflows; worked with Perl automated jobs and JSON parsing to integrate Recorded Future threat intelligence.</p>
+      <p><strong>Security &amp; collaboration:</strong> CrowdStrike Falcon, Falcon Next-Gen SIEM, AWS GuardDuty, Entra ID, Okta, Proofpoint, Defender for Office 365, Palo Alto, Cisco, ANY.RUN, VirusTotal, Recorded Future, Jira, ServiceNow, Confluence, SharePoint.</p>
     </section>
 
     <section>
-      <h2>Certification</h2>
-      <p><strong>CompTIA Security+</strong> | Active February 2026 &ndash; February 2029</p>
-    </section>
-
-    <section>
-      <h2>Education &amp; Technical Training</h2>
+      <h2>Education &amp; certification</h2>
       <div class="role-head">
-        <span class="role-title">University of Central Missouri</span>
-        <span class="role-date">September 2019 &ndash; April 2023</span>
+        <span class="role-title">University of Central Missouri | B.S.</span>
+        <span class="role-date">Apr 2023</span>
       </div>
-      <p>Bachelor of Science in Cyber/Computer Forensics and Counterterrorism</p>
-      <p>Additional learning: academic coursework in SQL, Python, and Java; Wireshark in an educational setting; Linux experience through CyberPatriot and Hack The Box; PowerShell fundamentals through hands-on training.</p>
+      <p>Cyber/Computer Forensics and Counterterrorism</p>
+      <div class="role-head" style="margin-top: 6px;">
+        <span class="role-title">CompTIA Security+ (active)</span>
+        <span class="role-date">Feb 2026 &ndash; Feb 2029</span>
+      </div>
     </section>
   </main>
 </body>

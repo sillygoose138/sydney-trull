@@ -549,6 +549,17 @@ header, main, footer {
   font-size: 1.15rem;
 }
 
+.inline-link {
+  color: var(--yellow);
+  text-decoration: none;
+  border-bottom: 1px solid rgba(223, 192, 89, 0.45);
+}
+
+.inline-link:hover {
+  color: var(--yellow-bright);
+  border-bottom-color: var(--yellow-bright);
+}
+
 .section-note {
   margin: 8px 0 0;
   max-width: 68ch;

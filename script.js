@@ -79,7 +79,7 @@
   // Mini interactive woodland psylosigilism motif switcher
   const motifs = [
     {
-      name: "Spore Stem",
+      name: "Spore stem",
       svg: `
         <path d="M60 106 C58 84, 44 74, 52 54 C57 42, 62 34, 60 24" stroke="#dfc059" stroke-width="5.5" stroke-linecap="round" fill="none" />
         <ellipse cx="53" cy="68" rx="2.6" ry="5.5" transform="rotate(-18 53 68)" fill="#0e130f" />

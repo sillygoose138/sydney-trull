@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=13" />
+  <link rel="stylesheet" href="styles.css?v=14" />
 </head>
 <body>
   <div class="psylo-bg" aria-hidden="true"></div>
@@ -44,53 +44,104 @@
       <p class="section-note">A few things I enjoy when I am not working. Looking for my work history? Head back to my <a class="inline-link" href="index.html">resume page</a>.</p>
     </div>
 
-    <div class="interests-grid">
-      <article class="card interest-card reveal is-visible">
-        <div class="interest-icon" aria-hidden="true">
-          <svg viewBox="0 0 48 48" fill="none">
-            <rect x="8" y="16" width="32" height="18" rx="8" stroke="#dfc059" stroke-width="1.4" fill="rgba(223,192,89,0.06)" />
-            <line x1="16" y1="22" x2="16" y2="28" stroke="#869674" stroke-width="1.5" />
-            <line x1="13" y1="25" x2="19" y2="25" stroke="#869674" stroke-width="1.5" />
-            <circle cx="31" cy="23" r="1.6" fill="#dfc059" />
-            <circle cx="34" cy="27" r="1.6" fill="#869674" />
-          </svg>
+    <section class="card game-section reveal is-visible">
+      <div class="shelf-head">
+        <div>
+          <span class="card-label">Video games</span>
+          <h2 class="sub-heading">What I play</h2>
         </div>
-        <h3>Video games</h3>
-        <p>What I play when I am off work:</p>
-        <div class="chip-group fav-chips">
-          <span class="chip">Minecraft</span>
-          <span class="chip">Enshrouded</span>
-          <span class="chip">League of Legends</span>
+      </div>
+      <div class="game-grid">
+        <div class="game-tile">
+          <div class="game-art-wrap">
+            <img src="assets/games/minecraft.jpg" alt="Voxel cottage glowing with lantern light at twilight, inspired by Minecraft" loading="lazy" />
+          </div>
+          <div class="game-meta">
+            <strong>Minecraft</strong>
+          </div>
         </div>
-      </article>
 
-      <article class="card interest-card reveal is-visible">
-        <div class="interest-icon" aria-hidden="true">
-          <svg viewBox="0 0 48 48" fill="none">
-            <circle cx="24" cy="24" r="16" stroke="#dfc059" stroke-width="1.4" fill="rgba(223,192,89,0.06)" />
-            <path d="M15 19 C21 17, 28 17.5, 33 20.5" stroke="#869674" stroke-width="1.8" stroke-linecap="round" />
-            <path d="M16.5 24.5 C21.5 23, 27 23.5, 31.5 26" stroke="#dfc059" stroke-width="1.7" stroke-linecap="round" />
-            <path d="M18 30 C22 29, 26.5 29.5, 29.5 31.2" stroke="#ede7d9" stroke-width="1.5" stroke-linecap="round" />
-          </svg>
-        </div>
-        <h3>2026 Spotify Wrapped</h3>
-        <p class="resume-muted">Send your screenshot or top artists, songs, and minutes and I will drop them in here.</p>
-        <div class="wrapped-slots">
-          <div class="wrapped-slot">
-            <span class="shelf-tag">Top artists</span>
-            <span>Coming soon</span>
+        <div class="game-tile">
+          <div class="game-art-wrap">
+            <img src="assets/games/enshrouded.jpg" alt="Mossy ancient stone archway in misty forest, inspired by Enshrouded" loading="lazy" />
           </div>
-          <div class="wrapped-slot">
-            <span class="shelf-tag">Top songs</span>
-            <span>Coming soon</span>
-          </div>
-          <div class="wrapped-slot">
-            <span class="shelf-tag">Minutes listened</span>
-            <span>Coming soon</span>
+          <div class="game-meta">
+            <strong>Enshrouded</strong>
           </div>
         </div>
-      </article>
-    </div>
+
+        <div class="game-tile">
+          <div class="game-art-wrap">
+            <img src="assets/games/league-of-legends.jpg" alt="Glowing arcane obelisk and golden crystals, inspired by League of Legends" loading="lazy" />
+          </div>
+          <div class="game-meta">
+            <strong>League of Legends</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="card wrapped-card reveal is-visible">
+      <div class="wrapped-top">
+        <div>
+          <span class="card-label">2026 Spotify Wrapped</span>
+          <h2 class="sub-heading">Year in music</h2>
+        </div>
+        <div class="wrapped-badges">
+          <span class="chip">39,865 min</span>
+          <span class="chip">Dark Pop</span>
+          <span class="chip">Listening age: 24</span>
+        </div>
+      </div>
+
+      <div class="wrapped-highlights">
+        <div class="wrapped-stat">
+          <span class="shelf-tag">Top artist</span>
+          <strong>Artemas</strong>
+          <span class="wrapped-sub">Top 0.5% fan</span>
+        </div>
+        <div class="wrapped-stat">
+          <span class="shelf-tag">Top song</span>
+          <strong>hate that i made you love me</strong>
+          <span class="wrapped-sub">68 plays</span>
+        </div>
+        <div class="wrapped-stat">
+          <span class="shelf-tag">Top album</span>
+          <strong>yustyna</strong>
+          <span class="wrapped-sub">365 minutes</span>
+        </div>
+        <div class="wrapped-stat">
+          <span class="shelf-tag">Top podcast</span>
+          <strong>The Broski Report with Brittany Broski</strong>
+          <span class="wrapped-sub">Top 27% fan</span>
+        </div>
+      </div>
+
+      <div class="wrapped-lists">
+        <div class="wrapped-list-box">
+          <span class="card-label">Top artists</span>
+          <ol class="wrapped-ol">
+            <li>Artemas</li>
+            <li>Powfu</li>
+            <li>Ouse</li>
+            <li>Henry Morris</li>
+            <li>Chase Atlantic</li>
+          </ol>
+        </div>
+        <div class="wrapped-list-box">
+          <span class="card-label">Top songs</span>
+          <ol class="wrapped-ol">
+            <li>hate that i made you love me</li>
+            <li>Sink or Swim</li>
+            <li>catacombs</li>
+            <li>radiohead</li>
+            <li>i&rsquo;m yours</li>
+          </ol>
+        </div>
+      </div>
+
+      <p class="wrapped-foot">Listening place: The back of a scooter at 12:51 AM &middot; Sound status: Single</p>
+    </section>
 
     <section class="shelf-wrap reveal is-visible">
       <div class="shelf-head">

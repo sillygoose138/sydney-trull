@@ -848,6 +848,32 @@ header, main, footer {
   background: rgba(14, 19, 15, 0.55);
 }
 
+/* Spotify Wrapped placeholder slots */
+.wrapped-slots {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+  margin-top: 14px;
+}
+
+.wrapped-slot {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  padding: 9px 10px;
+  border-radius: var(--radius-sm);
+  border: 1px dashed rgba(223, 192, 89, 0.3);
+  background: rgba(14, 19, 15, 0.52);
+  font-size: 0.8rem;
+  color: var(--text-dim);
+}
+
+@media (max-width: 640px) {
+  .wrapped-slots {
+    grid-template-columns: 1fr;
+  }
+}
+
 .sigil-switcher-wrap {
   display: flex;
   align-items: center;

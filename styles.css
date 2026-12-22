@@ -832,6 +832,22 @@ header, main, footer {
   margin-bottom: 14px;
 }
 
+.animal-icon-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.animal-icon-row svg {
+  width: 42px;
+  height: 42px;
+  padding: 5px;
+  border-radius: 10px;
+  border: 1px solid rgba(134, 150, 116, 0.24);
+  background: rgba(14, 19, 15, 0.55);
+}
+
 .sigil-switcher-wrap {
   display: flex;
   align-items: center;

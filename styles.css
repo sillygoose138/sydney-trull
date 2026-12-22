@@ -449,6 +449,98 @@ header, main, footer {
   font-size: 1.15rem;
 }
 
+.section-note {
+  margin: 8px 0 0;
+  max-width: 68ch;
+  color: var(--text-dim);
+  font-size: 0.92rem;
+}
+
+/* Before / After Case Studies */
+.case-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.case-card {
+  display: flex;
+  flex-direction: column;
+}
+
+.case-card h3 {
+  margin: 0 0 14px;
+  font-size: 1.14rem;
+}
+
+.before-after {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  flex: 1;
+}
+
+.ba-block {
+  padding: 12px 13px;
+  border-radius: var(--radius-sm);
+  border: 1px solid rgba(142, 164, 141, 0.2);
+  background: rgba(11, 16, 13, 0.52);
+}
+
+.ba-after {
+  border-color: rgba(232, 197, 71, 0.34);
+  background: rgba(232, 197, 71, 0.05);
+}
+
+.ba-tag {
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--moss);
+  margin-bottom: 4px;
+}
+
+.ba-after .ba-tag {
+  color: var(--yellow);
+}
+
+.ba-block p {
+  margin: 0;
+  font-size: 0.89rem;
+  line-height: 1.5;
+  color: var(--text-muted);
+}
+
+.ba-arrow {
+  text-align: center;
+  color: var(--yellow);
+  font-size: 0.95rem;
+  line-height: 1;
+  opacity: 0.85;
+}
+
+.case-tools {
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1px solid rgba(142, 164, 141, 0.14);
+}
+
+.case-tools .chip {
+  font-size: 0.78rem;
+  padding: 4px 9px;
+}
+
+.fav-chips {
+  margin-top: 14px;
+}
+
+.fav-chips .chip {
+  font-size: 0.78rem;
+  padding: 4px 9px;
+}
+
 /* Timeline */
 .timeline {
   position: relative;
@@ -881,6 +973,7 @@ body.motion-off #spore-canvas {
   }
 
   .glance-grid,
+  .case-grid,
   .skills-grid,
   .interests-grid,
   .shelf-grid,

@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=5" />
+  <link rel="stylesheet" href="styles.css?v=6" />
 </head>
 <body>
   <div class="psylo-bg" aria-hidden="true"></div>
@@ -449,21 +449,41 @@
         <div class="shelf-wrap reveal">
           <div class="shelf-head">
             <span class="card-label">Meet the three cats</span>
-            <p>Names and photos ready to drop in whenever you want to feature them.</p>
+            <p>Sammy, Beans, and Ponyo. Click any card to see more photos.</p>
           </div>
-          <div class="shelf-grid">
-            <div class="shelf-item cat-slot">
-              <span class="shelf-tag">Cat 01</span>
-              <strong>Name &amp; photo coming soon</strong>
-            </div>
-            <div class="shelf-item cat-slot">
-              <span class="shelf-tag">Cat 02</span>
-              <strong>Name &amp; photo coming soon</strong>
-            </div>
-            <div class="shelf-item cat-slot">
-              <span class="shelf-tag">Cat 03</span>
-              <strong>Name &amp; photo coming soon</strong>
-            </div>
+          <div class="shelf-grid cat-grid">
+            <button class="shelf-item cat-card" type="button" data-cat="sammy" aria-label="Show next photo of Sammy">
+              <div class="cat-photo-wrap">
+                <img class="cat-photo" src="assets/cats/sammy-1.jpg" alt="Sammy, orange fluffy cat" loading="lazy" />
+                <span class="cat-counter" aria-hidden="true">1 / 5</span>
+              </div>
+              <div class="cat-meta">
+                <strong>Sammy</strong>
+                <span class="shelf-tag">Orange floof</span>
+              </div>
+            </button>
+
+            <button class="shelf-item cat-card" type="button" data-cat="beans" aria-label="Show next photo of Beans">
+              <div class="cat-photo-wrap">
+                <img class="cat-photo" src="assets/cats/beans-1.jpg" alt="Beans, black cat wearing a pink collar" loading="lazy" />
+                <span class="cat-counter" aria-hidden="true">1 / 2</span>
+              </div>
+              <div class="cat-meta">
+                <strong>Beans</strong>
+                <span class="shelf-tag">Black cat</span>
+              </div>
+            </button>
+
+            <button class="shelf-item cat-card" type="button" data-cat="ponyo" aria-label="Show next photo of Ponyo">
+              <div class="cat-photo-wrap">
+                <img class="cat-photo" src="assets/cats/ponyo-1.jpg" alt="Ponyo, black and white cat in golden sunlight" loading="lazy" />
+                <span class="cat-counter" aria-hidden="true">1 / 5</span>
+              </div>
+              <div class="cat-meta">
+                <strong>Ponyo</strong>
+                <span class="shelf-tag">Black &amp; white</span>
+              </div>
+            </button>
           </div>
         </div>
       </div>
@@ -510,6 +530,6 @@
     </div>
   </footer>
 
-  <script src="script.js?v=5"></script>
+  <script src="script.js?v=6"></script>
 </body>
 </html>

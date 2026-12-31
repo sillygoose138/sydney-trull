@@ -276,6 +276,82 @@
   window.addEventListener("resize", resizeCanvas);
   startSpores();
 
+  // Scroll-scrubbed background video
+  const bgVideo = document.getElementById("bg-video");
+  if (bgVideo) {
+    let targetTime = 0;
+    let currentTime = 0;
+    let videoReady = false;
+    let scrubRaf = null;
+
+    const getScrollProgress = () => {
+      const maxScroll = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
+      return Math.min(1, Math.max(0, window.scrollY / maxScroll));
+    };
+
+    const updateTarget = () => {
+      if (!videoReady || !bgVideo.duration || !Number.isFinite(bgVideo.duration)) return;
+      // Stay slightly inside [0, duration) so the final frame never blanks
+      const safeDuration = Math.max(0, bgVideo.duration - 0.04);
+      targetTime = getScrollProgress() * safeDuration;
+      if (!scrubRaf && motionEnabled) {
+        scrubRaf = requestAnimationFrame(tickScrub);
+      }
+    };
+
+    const tickScrub = () => {
+      scrubRaf = null;
+      if (!motionEnabled || !videoReady) return;
+      const diff = targetTime - currentTime;
+      if (Math.abs(diff) > 0.004) {
+        currentTime += diff * 0.16;
+        if (!bgVideo.seeking) {
+          try {
+            bgVideo.currentTime = currentTime;
+          } catch (_) {
+            // Ignore seek errors while browser buffers
+          }
+        }
+        scrubRaf = requestAnimationFrame(tickScrub);
+      } else {
+        currentTime = targetTime;
+        if (!bgVideo.seeking && Math.abs(bgVideo.currentTime - currentTime) > 0.02) {
+          try {
+            bgVideo.currentTime = currentTime;
+          } catch (_) {
+            // Ignore seek errors while browser buffers
+          }
+        }
+      }
+    };
+
+    const onReady = () => {
+      videoReady = true;
+      bgVideo.pause();
+      targetTime = getScrollProgress() * Math.max(0, (bgVideo.duration || 0) - 0.04);
+      currentTime = targetTime;
+      try {
+        bgVideo.currentTime = currentTime;
+      } catch (_) {
+        // Ignore initial seek error if not yet decoded
+      }
+    };
+
+    if (bgVideo.readyState >= 1) {
+      onReady();
+    } else {
+      bgVideo.addEventListener("loadedmetadata", onReady, { once: true });
+    }
+
+    window.addEventListener("scroll", updateTarget, { passive: true });
+    window.addEventListener("resize", updateTarget, { passive: true });
+    bgVideo.addEventListener("seeked", () => {
+      if (motionEnabled && Math.abs(targetTime - currentTime) > 0.004 && !scrubRaf) {
+        scrubRaf = requestAnimationFrame(tickScrub);
+      }
+    });
+  }
+
   // Motion preference toggle button
   const motionBtn = document.getElementById("motion-toggle");
   const motionState = document.getElementById("motion-state");

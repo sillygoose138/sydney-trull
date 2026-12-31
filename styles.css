@@ -1,21 +1,22 @@
 :root {
-  --bg: #0e130f;
-  --bg-elev: #141a15;
-  --bg-card: rgba(20, 26, 21, 0.84);
-  --bg-card-hover: rgba(26, 34, 27, 0.94);
-  --border: rgba(134, 150, 116, 0.24);
-  --border-gold: rgba(223, 192, 89, 0.44);
+  --bg: #0c0f13;
+  --bg-elev: #13171e;
+  --bg-card: rgba(16, 19, 26, 0.72);
+  --bg-card-hover: rgba(21, 25, 34, 0.84);
+  --border: rgba(133, 158, 166, 0.24);
+  --border-gold: rgba(227, 201, 114, 0.44);
 
-  --text: #ede7d9;
-  --text-muted: #b2b5a7;
-  --text-dim: #848d7c;
+  --text: #edf0f2;
+  --text-muted: #b0b9c2;
+  --text-dim: #7f8b96;
 
-  --yellow: #dfc059;
-  --yellow-bright: #edd173;
-  --yellow-soft: rgba(223, 192, 89, 0.13);
-  --moss: #869674;
-  --moss-soft: rgba(134, 150, 116, 0.12);
-  --terracotta: #b66d48;
+  --yellow: #e3c972;
+  --yellow-bright: #f2dc8f;
+  --yellow-soft: rgba(227, 201, 114, 0.13);
+  --moss: #85a1a8;
+  --moss-soft: rgba(133, 161, 168, 0.12);
+  --mauve: #a68598;
+  --terracotta: #a68598;
 
   --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   --font-serif: "Cormorant Garamond", Georgia, serif;
@@ -42,8 +43,8 @@ body {
   font-size: 16px;
   line-height: 1.65;
   background:
-    radial-gradient(900px 520px at 82% -4%, rgba(232, 197, 71, 0.08), transparent 65%),
-    radial-gradient(760px 520px at 8% 35%, rgba(82, 112, 86, 0.12), transparent 68%),
+    radial-gradient(900px 520px at 82% -4%, rgba(227, 201, 114, 0.06), transparent 65%),
+    radial-gradient(760px 520px at 8% 35%, rgba(133, 161, 168, 0.09), transparent 68%),
     var(--bg);
   color: var(--text);
   overflow-x: hidden;
@@ -59,9 +60,9 @@ body {
   object-fit: cover;
   pointer-events: none;
   z-index: 0;
-  opacity: 0.58;
-  filter: grayscale(65%) brightness(0.62) contrast(0.95);
-  background: #0e130f;
+  opacity: 0.6;
+  filter: grayscale(62%) brightness(0.62) contrast(0.96);
+  background: #0c0f13;
 }
 
 .bg-video-scrim {
@@ -69,7 +70,7 @@ body {
   inset: 0;
   pointer-events: none;
   z-index: 0;
-  background: rgba(14, 19, 15, 0.52);
+  background: linear-gradient(180deg, rgba(12, 15, 19, 0.44), rgba(12, 15, 19, 0.56));
 }
 
 /* Fallback static repeating pattern (shown when video is off or loading) */
@@ -123,9 +124,9 @@ header, main, footer {
   position: sticky;
   top: 0;
   z-index: 40;
-  backdrop-filter: blur(12px);
-  background: rgba(11, 16, 13, 0.8);
-  border-bottom: 1px solid rgba(142, 164, 141, 0.14);
+  backdrop-filter: blur(14px);
+  background: rgba(12, 15, 19, 0.72);
+  border-bottom: 1px solid rgba(133, 161, 168, 0.18);
 }
 
 .header-inner {
@@ -432,10 +433,11 @@ header, main, footer {
   line-height: 1.15;
 }
 
-/* Cards with organic vines, leaves, and tiny mushrooms growing off corners */
+/* Cards with frosted smoked-glass look and muted prism-palette botanical corners */
 .card {
-  background: rgba(16, 22, 18, 0.78);
-  backdrop-filter: blur(5px);
+  background: var(--bg-card);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
   border: 1px solid var(--border);
   border-radius: var(--radius);
   padding: 24px;
@@ -451,26 +453,26 @@ header, main, footer {
   pointer-events: none;
   background-repeat: no-repeat;
   background-size: contain;
-  opacity: 0.88;
+  opacity: 0.86;
   transition: transform 0.45s ease, opacity 0.35s ease;
 }
 
-/* Top-right curling vine & tiny mushroom */
+/* Top-right curling slate-teal vine & soft gold mushroom */
 .card::before {
   top: -16px;
   right: -12px;
   width: 68px;
   height: 44px;
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 68 44' fill='none'%3E%3Cpath d='M4 34 C16 28, 22 14, 38 14 C48 14, 52 22, 46 27 C42 30, 38 25, 41 21' stroke='%23869674' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpath d='M22 20 C20 12, 26 9, 29 14 Z' fill='%23869674' opacity='0.82'/%3E%3Cpath d='M52 29 C52 20, 56 16, 56 12' stroke='%23dfc059' stroke-width='1.6' stroke-linecap='round'/%3E%3Cpath d='M48 14 C50 6, 62 6, 64 14 Q56 16 48 14 Z' fill='%23dfc059' opacity='0.9'/%3E%3Ccircle cx='54' cy='10' r='1' fill='%23ede7d9'/%3E%3Ccircle cx='59' cy='11' r='0.9' fill='%23ede7d9'/%3E%3Ccircle cx='12' cy='14' r='1.3' fill='%23ede7d9' opacity='0.7'/%3E%3C/svg%3E");
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 68 44' fill='none'%3E%3Cpath d='M4 34 C16 28, 22 14, 38 14 C48 14, 52 22, 46 27 C42 30, 38 25, 41 21' stroke='%2385a1a8' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpath d='M22 20 C20 12, 26 9, 29 14 Z' fill='%2385a1a8' opacity='0.82'/%3E%3Cpath d='M52 29 C52 20, 56 16, 56 12' stroke='%23e3c972' stroke-width='1.6' stroke-linecap='round'/%3E%3Cpath d='M48 14 C50 6, 62 6, 64 14 Q56 16 48 14 Z' fill='%23e3c972' opacity='0.9'/%3E%3Ccircle cx='54' cy='10' r='1' fill='%23edf0f2'/%3E%3Ccircle cx='59' cy='11' r='0.9' fill='%23edf0f2'/%3E%3Ccircle cx='12' cy='14' r='1.3' fill='%23a68598' opacity='0.8'/%3E%3C/svg%3E");
 }
 
-/* Bottom-left fiddlehead leaf sprout */
+/* Bottom-left muted mauve & slate-teal fiddlehead sprout */
 .card::after {
   bottom: -14px;
   left: -10px;
   width: 58px;
   height: 38px;
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 58 38' fill='none'%3E%3Cpath d='M52 24 C38 24, 28 32, 16 26 C8 22, 8 12, 16 10 C22 9, 24 16, 19 19' stroke='%23869674' stroke-width='1.4' stroke-linecap='round'/%3E%3Cpath d='M32 25 C28 18, 34 14, 37 21 Z' fill='%23869674' opacity='0.85'/%3E%3Cpath d='M22 28 C18 33, 12 32, 14 26 Z' fill='%23dfc059' opacity='0.78'/%3E%3Ccircle cx='8' cy='8' r='1.2' fill='%23dfc059' opacity='0.75'/%3E%3C/svg%3E");
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 58 38' fill='none'%3E%3Cpath d='M52 24 C38 24, 28 32, 16 26 C8 22, 8 12, 16 10 C22 9, 24 16, 19 19' stroke='%2385a1a8' stroke-width='1.4' stroke-linecap='round'/%3E%3Cpath d='M32 25 C28 18, 34 14, 37 21 Z' fill='%23a68598' opacity='0.78'/%3E%3Cpath d='M22 28 C18 33, 12 32, 14 26 Z' fill='%23e3c972' opacity='0.78'/%3E%3Ccircle cx='8' cy='8' r='1.2' fill='%23edf0f2' opacity='0.7'/%3E%3C/svg%3E");
 }
 
 /* Vary corners slightly on alternating cards so it feels hand-grown */
@@ -1355,23 +1357,26 @@ header, main, footer {
 .resume-card {
   position: relative;
   border-radius: 26px 10px 26px 10px;
-  border: 1px solid rgba(223, 192, 89, 0.36);
+  border: 1px solid rgba(133, 161, 168, 0.34);
   background:
-    radial-gradient(520px circle at var(--mx, 50%) var(--my, 15%), rgba(223, 192, 89, 0.08), transparent 55%),
-    rgba(16, 22, 18, 0.84);
+    radial-gradient(520px circle at var(--mx, 50%) var(--my, 15%), rgba(227, 201, 114, 0.08), transparent 55%),
+    radial-gradient(460px circle at 85% 90%, rgba(166, 133, 152, 0.06), transparent 60%),
+    rgba(14, 17, 23, 0.76);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
   box-shadow:
-    0 24px 60px rgba(0, 0, 0, 0.48),
-    0 0 0 1px rgba(134, 150, 116, 0.14) inset;
+    0 24px 60px rgba(0, 0, 0, 0.52),
+    0 0 0 1px rgba(133, 161, 168, 0.14) inset;
   transform-style: preserve-3d;
   transition: transform 0.22s ease-out, border-color 0.25s ease, box-shadow 0.25s ease;
   will-change: transform;
 }
 
 .resume-card:hover {
-  border-color: rgba(223, 192, 89, 0.56);
+  border-color: rgba(227, 201, 114, 0.5);
   box-shadow:
-    0 30px 70px rgba(0, 0, 0, 0.56),
-    0 0 0 1px rgba(223, 192, 89, 0.22) inset;
+    0 30px 70px rgba(0, 0, 0, 0.6),
+    0 0 0 1px rgba(227, 201, 114, 0.18) inset;
 }
 
 body.motion-off .bg-video {
@@ -1380,7 +1385,7 @@ body.motion-off .bg-video {
 
 body.motion-off .resume-card {
   transform: none !important;
-  background: rgba(16, 22, 18, 0.84);
+  background: rgba(14, 17, 23, 0.78);
 }
 
 .resume-actions {

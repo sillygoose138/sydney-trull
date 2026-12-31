@@ -291,9 +291,10 @@
 
     const updateTarget = () => {
       if (!videoReady || !bgVideo.duration || !Number.isFinite(bgVideo.duration)) return;
-      // Stay slightly inside [0, duration) so the final frame never blanks
-      const safeDuration = Math.max(0, bgVideo.duration - 0.04);
-      targetTime = getScrollProgress() * safeDuration;
+      // Start past the initial black frame so tendrils are visible right at the top
+      const startOffset = Math.min(bgVideo.duration * 0.12, 1.2);
+      const safeDuration = Math.max(0, bgVideo.duration - startOffset - 0.04);
+      targetTime = startOffset + getScrollProgress() * safeDuration;
       if (!scrubRaf && motionEnabled) {
         scrubRaf = requestAnimationFrame(tickScrub);
       }
@@ -328,7 +329,9 @@
     const onReady = () => {
       videoReady = true;
       bgVideo.pause();
-      targetTime = getScrollProgress() * Math.max(0, (bgVideo.duration || 0) - 0.04);
+      const startOffset = Math.min((bgVideo.duration || 0) * 0.12, 1.2);
+      const safeDuration = Math.max(0, (bgVideo.duration || 0) - startOffset - 0.04);
+      targetTime = startOffset + getScrollProgress() * safeDuration;
       currentTime = targetTime;
       try {
         bgVideo.currentTime = currentTime;
